@@ -10,8 +10,10 @@ export default function GradesPage() {
     <>
       <PageHero
         kicker="Grades"
-        title="The names used on the floor."
-        lede="Copper ingot, copper wire, aluminium ingot, and the scrap grades — all at 99.9%+ purity. A trade name is a start. The grade is the metal itself."
+        title="The names used on site."
+        lede="Millberry, telewire, armature, and aluminium scrap — quality-graded at 99.9%+ purity. A trade name is a start. The grade is the metal itself."
+        breadcrumbLabel="Grades"
+        breadcrumbPath="/grades"
       />
 
       <section className="section">
@@ -21,8 +23,8 @@ export default function GradesPage() {
           </p>
           <h2>Call it by the name you know.</h2>
           <p className="measure">
-            The yard will match the name to the lot, or tell you it is mixed.
-            Rates are not listed here.
+            The office will match the name to the lot after transparent
+            inspection. Rates are not listed here.
           </p>
           <dl className="grade-glossary">
             {gradeTerms.map((term) => (
@@ -48,18 +50,18 @@ export default function GradesPage() {
           </div>
           <div className="measure">
             <p>
-              Copper, aluminium, brass, and mixed lots are described in full
-              on the materials page, with the forms the yard actually sees.
+              Copper and aluminium grades are described in full on the
+              materials page, with the forms the office actually sees.
             </p>
             <div className="actions">
               <Link className="btn btn-ink" href="/materials">
-                Materials
+                Explore Our Materials
               </Link>
               <Link className="btn btn-line" href="/process">
                 How a deal works
               </Link>
               <Link className="btn btn-line" href="/contact">
-                Enquiry
+                Contact Our Team
               </Link>
             </div>
           </div>

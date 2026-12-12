@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { JsonLd } from "@/components/JsonLd";
 import { PageHero } from "@/components/PageHero";
 import { pageMetadata } from "@/lib/metadata";
 import { faqs } from "@/lib/site";
@@ -21,10 +22,13 @@ const faqJsonLd = {
 export default function FaqPage() {
   return (
     <>
+      <JsonLd data={faqJsonLd} />
       <PageHero
         kicker="FAQ"
-        title="Questions the yard hears often."
-        lede="Rates are not listed online. Grades wait for the metal on the floor. The address is on the contact page."
+        title="Questions the office hears often."
+        lede="Rates are not listed online. Grades wait for transparent on-site inspection and accurate weighment. Addresses and GSTIN are on the contact page."
+        breadcrumbLabel="FAQ"
+        breadcrumbPath="/faq"
       />
 
       <section className="section">
@@ -43,12 +47,6 @@ export default function FaqPage() {
           </div>
         </div>
       </section>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(faqJsonLd).replace(/</g, "\\u003c"),
-        }}
-      />
 
       <section className="section band-dark">
         <div className="wrap prose-grid">
@@ -56,14 +54,15 @@ export default function FaqPage() {
             <span>02</span> Still unsure
           </p>
           <div>
-            <h2>Send a slip, or read the process.</h2>
+            <h2>Send an enquiry, or read the process.</h2>
             <p className="hero-lede measure rate-note">
               The enquiry form takes a name, a phone, and the material. The
-              process page shows how a lot is settled once it reaches Panipat.
+              process page shows how a lot is settled once it reaches the
+              Samalkha office.
             </p>
             <div className="actions">
               <Link className="btn btn-copper" href="/contact">
-                Contact
+                Contact Our Team
               </Link>
               <Link className="btn btn-ghost" href="/process">
                 Process

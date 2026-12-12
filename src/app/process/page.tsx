@@ -12,7 +12,9 @@ export default function ProcessPage() {
       <PageHero
         kicker="Process"
         title="Offer, inspection, weighment, settlement."
-        lede="A lot moves the same way every time. The grade and the rate wait until the metal is on the floor at Panipat."
+        lede="Graded with care. Settled with clarity. A lot moves the same way every time — after transparent on-site inspection and accurate weighment at Samalkha."
+        breadcrumbLabel="Process"
+        breadcrumbPath="/process"
       />
 
       <section className="section">
@@ -32,7 +34,7 @@ export default function ProcessPage() {
       <section className="section band-sand">
         <div className="wrap">
           <p className="kicker">
-            <span>02</span> On the floor
+            <span>02</span> On site
           </p>
           <h2>What decides the grade.</h2>
           <div className="parties">
@@ -52,7 +54,7 @@ export default function ProcessPage() {
             <p className="kicker">
               <span>03</span> Before you come
             </p>
-            <h2>What to tell the yard.</h2>
+            <h2>What to tell the office.</h2>
           </div>
           <ol className="check-list">
             {briefing.map((item, index) => (
@@ -74,14 +76,14 @@ export default function ProcessPage() {
             <span>04</span> Next
           </p>
           <div>
-            <h2>Prepare a slip, or read the names.</h2>
+            <h2>Send an enquiry, or read the names.</h2>
             <p className="hero-lede measure rate-note">
               Use the enquiry form if you are bringing a load. Use the grades
               page if you want the trade names before you call.
             </p>
             <div className="actions">
               <Link className="btn btn-copper" href="/contact">
-                Enquiry slip
+                Contact Our Team
               </Link>
               <Link className="btn btn-ghost" href="/grades">
                 Grade names

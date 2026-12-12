@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { BrochureLink } from "@/components/BrochureLink";
 import { company, nav, offices, purity } from "@/lib/site";
 import { Logo } from "./Logo";
 
@@ -10,10 +9,10 @@ const explore = [
 ];
 
 const materials = [
-  { href: "/materials#copper-ingot", label: "Copper ingot" },
-  { href: "/materials#copper-wire", label: "Copper wire" },
-  { href: "/materials#aluminium-ingot", label: "Aluminium ingot" },
-  { href: "/grades", label: "Grade names" },
+  { href: "/materials#millberry", label: "Millberry" },
+  { href: "/materials#telewire", label: "Telewire" },
+  { href: "/materials#armature", label: "Armature" },
+  { href: "/materials#aluminium", label: "Aluminium" },
   { href: "/materials", label: "All materials" },
 ];
 
@@ -30,8 +29,8 @@ export function Footer() {
             <Logo className="footer-logo" />
           </Link>
           <p className="footer-tagline">
-            Copper, aluminium, and brass at {purity} purity. Yard in
-            Samalkha, sales through Delhi — graded metal, clear settlement.
+            Copper and aluminium scrap at {purity} purity. Graded with care.
+            Settled with clarity — Samalkha office, sales across Delhi NCR.
           </p>
           <p className="hindi footer-hindi" lang="hi">
             {company.hindiName}
@@ -51,16 +50,13 @@ export function Footer() {
             >
               WhatsApp
             </a>
-            <BrochureLink
-              className="btn btn-line footer-brochure"
-              label="Brochure"
-            />
           </div>
           <p className="footer-direct">
             <a href={`tel:${company.phoneTel}`}>{company.phoneDisplay}</a>
             <span aria-hidden="true">·</span>
             <a href={`mailto:${company.email}`}>{company.email}</a>
           </p>
+          <p className="footer-direct">GSTIN {company.gstin}</p>
         </div>
 
         <div className="footer-columns">
@@ -107,6 +103,21 @@ export function Footer() {
               ))}
             </ul>
           </div>
+
+          <div className="footer-col">
+            <p className="footer-heading">Legal</p>
+            <ul className="footer-list">
+              <li>
+                <Link href="/privacy">Privacy Policy</Link>
+              </li>
+              <li>
+                <Link href="/terms">Terms of Use</Link>
+              </li>
+              <li>
+                <Link href="/cookies">Cookie Policy</Link>
+              </li>
+            </ul>
+          </div>
         </div>
       </div>
 
@@ -118,7 +129,19 @@ export function Footer() {
             <span className="footer-dot" aria-hidden="true">
               ·
             </span>
-            <span>Purity {purity}</span>
+            <span>GSTIN {company.gstin}</span>
+            <span className="footer-dot" aria-hidden="true">
+              ·
+            </span>
+            <Link href="/privacy">Privacy</Link>
+            <span className="footer-dot" aria-hidden="true">
+              ·
+            </span>
+            <Link href="/terms">Terms</Link>
+            <span className="footer-dot" aria-hidden="true">
+              ·
+            </span>
+            <Link href="/cookies">Cookies</Link>
             <span className="footer-dot" aria-hidden="true">
               ·
             </span>

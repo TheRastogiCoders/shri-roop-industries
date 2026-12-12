@@ -1,7 +1,9 @@
 import Link from "next/link";
+import { JsonLd } from "@/components/JsonLd";
 import { MetalPhoto } from "@/components/MetalPhoto";
 import { PageHero } from "@/components/PageHero";
 import { pageMetadata } from "@/lib/metadata";
+import { productListJsonLd } from "@/lib/schema";
 import { briefing, gallery, materials, products, purity } from "@/lib/site";
 
 export const metadata = pageMetadata("/materials");
@@ -9,10 +11,13 @@ export const metadata = pageMetadata("/materials");
 export default function MaterialsPage() {
   return (
     <>
+      <JsonLd data={productListJsonLd()} />
       <PageHero
         kicker="Materials"
-        title="Copper ingot, copper wire, aluminium ingot."
-        lede={`Ingots and wire at ${purity} purity, with the scrap grades the trade still names — millberry, birch, candy, extrusion, brass. The name is a start. The grade is the metal on the floor.`}
+        title="Copper and aluminium, graded with care."
+        lede={`Quality-graded scrap at ${purity} purity — from Millberry and Telewire to Armature copper, plus aluminium. Transparent inspection and accurate weighment at Samalkha.`}
+        breadcrumbLabel="Materials"
+        breadcrumbPath="/materials"
       />
 
       <section className="section" id="products">
@@ -20,11 +25,11 @@ export default function MaterialsPage() {
           <p className="kicker">
             <span>01</span> Lead products
           </p>
-          <h2>Ingots and wire, at {purity} purity.</h2>
+          <h2>What we deal in, at {purity} purity.</h2>
           <p className="measure">
-            Copper ingot, copper wire, and aluminium ingot are the forms most
-            buyers ask for first. Every product on this page is supplied at{" "}
-            {purity} purity.
+            Copper grades and aluminium scrap for workshops, traders, and
+            melting shops. Every product on this page is graded with care and
+            settled with clarity.
           </p>
           <div className="product-grid">
             {products.map((product) => (
@@ -48,9 +53,9 @@ export default function MaterialsPage() {
       <section className="section grade-section band-sand">
         <div className="wrap">
           <p className="kicker">
-            <span>02</span> On the floor
+            <span>02</span> On site
           </p>
-          <h2>Forms the yard sees.</h2>
+          <h2>Forms the office sees.</h2>
           <ul className="grade-photos">
             {gallery.map((photo) => (
               <li key={photo.caption}>
@@ -123,9 +128,9 @@ export default function MaterialsPage() {
         <div className="wrap prose-grid">
           <div>
             <p className="kicker">
-              <span>06</span> Before you come
+              <span>03</span> Before you come
             </p>
-            <h2>What to tell the yard.</h2>
+            <h2>What to tell the office.</h2>
           </div>
           <ol className="check-list">
             {briefing.map((item, index) => (
@@ -144,19 +149,18 @@ export default function MaterialsPage() {
       <section className="section band-dark">
         <div className="wrap prose-grid">
           <p className="kicker kicker-on-dark">
-            <span>07</span> Rates
+            <span>04</span> Rates
           </p>
           <div>
             <h2>A rate is not listed here.</h2>
             <p className="hero-lede measure rate-note">
-              Purity is {purity} across copper ingot, copper wire, aluminium
-              ingot, and the graded forms. Rates still move with the day, and
-              two lots with the same name can be different metal. The yard
-              prices what it can see and weigh.
+              Purity is {purity} across copper and aluminium grades. Rates
+              still move with the day. The office prices what it can see and
+              weigh — transparent inspection, accurate weighment.
             </p>
             <div className="actions">
               <Link className="btn btn-copper" href="/contact">
-                Prepare an enquiry
+                Contact Our Team
               </Link>
               <Link className="btn btn-ghost" href="/grades">
                 Grade names

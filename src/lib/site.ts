@@ -8,7 +8,7 @@ export const company = {
   shortName: "Shri Roop Industries",
   hindiName: "श्री रूप इंडस्ट्रीज प्राइवेट लिमिटेड",
   description:
-    "Shri Roop Industries Pvt. Ltd. deals in copper, aluminium, and brass scrap from its yard in Samalkha, District Panipat, with sales offices in Delhi.",
+    "Copper and aluminium scrap in Samalkha, Panipat and Delhi NCR. Millberry, telewire, armature copper and graded aluminium at 99.9%+ purity with transparent inspection and accurate weighment.",
   streetAddress:
     "Khewat No. 1193, Khasra No. 70, NH-44, Near Different Gym, Opposite Geeta Ashram, GT Karnal Road",
   locality: "Samalkha",
@@ -21,21 +21,13 @@ export const company = {
   phoneTel: "+919927848855",
   phoneWhatsApp: "919927848855",
   email: "parth@rastogiassociates.com",
-} as const;
-
-export const brochure = {
-  href: "/docs/Shree-Roop-Industries-Brochure.pdf",
-  label: "Company brochure",
-  filename: "Shree-Roop-Industries-Brochure.pdf",
-  pages: 4,
-  summary:
-    "Official firm brochure: copper, aluminium, and brass grades, Samalkha yard, Delhi sales offices, phone, and email.",
+  gstin: "06AAICV0763E1ZF",
 } as const;
 
 export const offices = [
   {
     id: "samalkha",
-    label: "Samalkha yard — visit",
+    label: "Samalkha office — visit",
     lines: [
       "Khewat No. 1193, Khasra No. 70",
       "NH-44, Near Different Gym",
@@ -49,9 +41,14 @@ export const offices = [
   },
   {
     id: "nsp",
-    label: "Sales Office",
-    lines: ["NSP", "Sales Office", "Delhi — 110034", "India"],
-    mapsQuery: "NSP Netaji Subhash Place, Delhi 110034",
+    label: "Sales Office — Netaji Subhash Place",
+    lines: [
+      "Netaji Subhash Place",
+      "Sales Office",
+      "Delhi — 110034",
+      "India",
+    ],
+    mapsQuery: "Netaji Subhash Place, Delhi 110034",
   },
   {
     id: "rama-vihar",
@@ -83,217 +80,178 @@ export const nav = [
   { href: "/contact", label: "Contact" },
 ] as const;
 
-export type MaterialTone = "copper" | "alum" | "brass" | "mixed";
+export type MaterialTone = "copper" | "alum";
 
 export const purity = "99.9%+" as const;
 
 export const ticker = [
-  "Copper ingot 99.9%+",
-  "Copper wire 99.9%+",
-  "Aluminium ingot 99.9%+",
-  "Millberry",
-  "Birch",
-  "Candy copper",
-  "Telewire",
-  "Enameled wire",
-  "Aluminium extrusion",
-  "Brass",
+  "Copper & aluminium scrap",
+  "Millberry 99.9%+",
+  "Telewire 99.9%+",
+  "Armature copper 99.9%+",
+  "On-site inspection",
+  "Transparent weighment",
 ] as const;
 
 export const samples = [
   {
-    metal: "Copper ingot",
-    tone: "copper",
-    line: `Purity ${purity}. Cast copper for melt and trade.`,
-    image: "/images/copper-ingot.jpg",
-    alt: "Stacked copper metal ingots",
-  },
-  {
-    metal: "Copper wire",
-    tone: "copper",
-    line: `Purity ${purity}. Bare bright wire and conductor.`,
+    metal: "Millberry",
+    tone: "copper" as MaterialTone,
+    line: `Purity ${purity}. Bare bright copper wire.`,
     image: "/images/stock-copper-wire.jpg",
-    alt: "Bare bright copper wire scrap",
+    alt: "Bare bright millberry copper wire",
   },
   {
-    metal: "Aluminium ingot",
-    tone: "alum",
-    line: `Purity ${purity}. Cast aluminium for foundry use.`,
-    image: "/images/aluminium-ingot.jpg",
-    alt: "Stacked aluminium metal ingots",
+    metal: "Telewire",
+    tone: "copper" as MaterialTone,
+    line: `Purity ${purity}. Communication cable copper.`,
+    image: "/images/copper-cable.jpg",
+    alt: "Copper telewire and communication cable",
+  },
+  {
+    metal: "Aluminium",
+    tone: "alum" as MaterialTone,
+    line: `Purity ${purity}. Graded aluminium scrap.`,
+    image: "/images/aluminium-scrap.jpg",
+    alt: "Graded aluminium scrap",
   },
 ] as const;
 
 export const products = [
   {
-    id: "copper-ingot",
-    name: "Copper ingot",
-    metal: "Copper",
-    tone: "copper" as MaterialTone,
-    purity,
-    image: "/images/copper-ingot.jpg",
-    alt: "Stacked copper metal ingots",
-    summary: "Cast copper ingots for melting shops, traders, and foundry feed.",
-    detail:
-      "Copper ingots from the yard for parties that need a clean melt. Supplied at 99.9%+ purity. Weight is taken at Panipat; the lot is the metal on the floor.",
-  },
-  {
-    id: "copper-wire",
-    name: "Copper wire",
+    id: "millberry",
+    name: "Millberry",
     metal: "Copper",
     tone: "copper" as MaterialTone,
     purity,
     image: "/images/stock-copper-wire.jpg",
-    alt: "Bare bright copper wire scrap ready for trade",
-    summary: "Bare bright copper wire and conductor for cable, winding, and trade.",
+    alt: "Bare bright millberry copper wire",
+    summary: "Bare, bright, unalloyed copper wire with no insulation.",
     detail:
-      "Copper wire in coils and straight lengths — millberry and related bright wire forms. Supplied at 99.9%+ purity. Insulation, enamel, or attachments change the grade and are noted at inspection.",
+      "Millberry is bare bright copper wire — no insulation and no heavy burning. Supplied at 99.9%+ purity. Graded with care at the Samalkha office; weight and grade are fixed from the lot itself.",
   },
   {
-    id: "aluminium-ingot",
-    name: "Aluminium ingot",
+    id: "telewire",
+    name: "Telewire",
+    metal: "Copper",
+    tone: "copper" as MaterialTone,
+    purity,
+    image: "/images/copper-cable.jpg",
+    alt: "Copper telewire from communication cable",
+    summary: "Copper conductor recovered from telephone and communication cable.",
+    detail:
+      "Telewire is copper from telephone and communication cable. Supplied at 99.9%+ purity on the recovered copper. Insulation and sheathing are noted at transparent on-site inspection.",
+  },
+  {
+    id: "armature",
+    name: "Armature",
+    metal: "Copper",
+    tone: "copper" as MaterialTone,
+    purity,
+    image: "/images/enameled-wire.jpg",
+    alt: "Armature copper from motors and windings",
+    summary: "Copper from motor armatures, stators, and related windings.",
+    detail:
+      "Armature copper from motors, stators, and winding assemblies, including related enameled wire. Supplied at 99.9%+ purity. Paper, enamel, and iron attachments are allowed for on inspection.",
+  },
+  {
+    id: "aluminium",
+    name: "Aluminium scrap",
     metal: "Aluminium",
     tone: "alum" as MaterialTone,
     purity,
-    image: "/images/aluminium-ingot.jpg",
-    alt: "Stacked aluminium metal ingots",
-    summary: "Cast aluminium ingots for foundries, fabricators, and melting shops.",
+    image: "/images/aluminium-scrap.jpg",
+    alt: "Graded aluminium scrap",
+    summary: "Quality-graded aluminium scrap for foundry and trade.",
     detail:
-      "Aluminium ingots for a melt that needs a known feed. Supplied at 99.9%+ purity. Paint, iron inserts, and mixed alloy lots are graded separately from this form.",
+      "Aluminium scrap graded at the Samalkha office with the same care as our copper lots — inspected on site, weighed transparently, and settled with clarity at 99.9%+ purity where the metal allows.",
   },
 ] as const;
 
 export const gallery = [
   {
-    src: "/images/stock-copper-sheets.jpg",
-    alt: "Stacks of copper sheets on pallets at an industrial yard",
-    caption: "Copper sheet",
-  },
-  {
     src: "/images/stock-copper-wire.jpg",
-    alt: "Bare bright copper wire scrap ready for recycling",
+    alt: "Bare bright millberry copper wire ready for trade",
     caption: "Millberry",
   },
   {
-    src: "/images/copper-ingot.jpg",
-    alt: "Stacked copper metal ingots",
-    caption: "Copper ingot",
+    src: "/images/copper-cable.jpg",
+    alt: "Copper telewire and cable scrap",
+    caption: "Telewire",
   },
   {
-    src: "/images/stock-copper-fittings.jpg",
-    alt: "Polished copper pipe fittings",
-    caption: "Copper fittings",
+    src: "/images/enameled-wire.jpg",
+    alt: "Enameled winding wire and armature copper",
+    caption: "Armature",
+  },
+  {
+    src: "/images/aluminium-scrap.jpg",
+    alt: "Graded aluminium scrap",
+    caption: "Aluminium",
   },
   {
     src: "/images/aluminium-ingot.jpg",
-    alt: "Stacked aluminium metal ingots",
-    caption: "Aluminium ingot",
+    alt: "Aluminium metal for trade",
+    caption: "Aluminium lot",
   },
   {
-    src: "/images/stock-aluminium-cans.jpg",
-    alt: "Crushed aluminium beverage cans baled for recycling",
-    caption: "UBC cans",
-  },
-  {
-    src: "/images/stock-metal-pipes.jpg",
-    alt: "Stacked metal pipes in a scrap yard",
-    caption: "Pipe scrap",
-  },
-  {
-    src: "/images/brass-scrap.jpg",
-    alt: "Yellow brass taps and fittings",
-    caption: "Brass",
-  },
-  {
-    src: "/images/stock-scrap-yard.jpg",
-    alt: "Corroded metal pipe scrap in a yard pile",
-    caption: "Yard lot",
-  },
-  {
-    src: "/images/stock-industrial-metal.jpg",
-    alt: "Welder working metal in an industrial shop",
-    caption: "Fabrication",
-  },
-  {
-    src: "/images/stock-factory-metal.jpg",
-    alt: "Industrial warehouse floor with overhead crane",
-    caption: "Works",
-  },
-  {
-    src: "/images/stock-metal-cans.jpg",
-    alt: "Used metal cans collected for recycling",
-    caption: "Cans",
+    src: "/images/stock-copper-sheets.jpg",
+    alt: "Copper metal at the Samalkha office",
+    caption: "Copper lot",
   },
 ] as const;
 
-export const yardPhoto = {
-  src: "/images/stock-scrap-yard.jpg",
-  alt: "Metal scrap piled at the Panipat yard",
+export const officePhoto = {
+  src: "/images/stock-industrial-metal.jpg",
+  alt: "Industrial metal work connected with the Samalkha office",
 } as const;
+
+/** @deprecated Use officePhoto — kept as alias for older imports */
+export const yardPhoto = officePhoto;
 
 export const dealSteps = [
   {
     number: "01",
     title: "Offer",
-    text: "Say what the metal is and roughly how much there is. A photograph can start the conversation. The grade is decided from the lot itself.",
+    text: "Say whether the lot is copper or aluminium — millberry, telewire, armature, or aluminium scrap — and roughly how much there is. A photograph can start the conversation.",
   },
   {
     number: "02",
     title: "Inspection",
-    text: "The yard looks at the metal, what is attached to it, and whether the lot is one form or several.",
+    text: "On-site inspection at the Samalkha office looks at the metal, what is attached to it, and whether the lot is one form or several.",
   },
   {
     number: "03",
     title: "Weighment",
-    text: "Weight is taken at the yard. The quantity in the settlement is that weight.",
+    text: "Transparent weighment is taken at the office. The quantity in the settlement is that weight.",
   },
   {
     number: "04",
     title: "Settlement",
-    text: "The rate is agreed for the lot that was seen and weighed, and the material moves on.",
+    text: "The rate is agreed for the lot that was seen and weighed. Graded with care. Settled with clarity.",
   },
 ] as const;
 
 export const processNotes = [
   {
     title: "Photographs help",
-    text: "A clear picture of the pile can start the talk. It does not fix a grade or a rate. That waits for the metal on the floor.",
+    text: "A clear picture of the lot can start the talk. It does not fix a grade or a rate. That waits for on-site inspection.",
   },
   {
     title: "One name, many lots",
-    text: "Two loads called millberry can still be different metal. Paint, tin, iron, and burning change the grade even when the word is the same.",
+    text: "Two loads called millberry or aluminium scrap can still be different metal. Paint, tin, iron, and burning change the grade even when the word is the same.",
   },
   {
     title: "No card rate",
-    text: "This website does not list prices. Copper, aluminium, and brass move with the day, and the yard prices what it can see and weigh.",
+    text: "This website does not list prices. Copper and aluminium move with the day, and the office prices what it can see and weigh.",
   },
 ] as const;
 
 export const gradeTerms = [
   {
-    name: "Copper ingot",
-    metal: "Copper",
-    text: `Cast copper ingots for melt and trade. Purity ${purity}.`,
-  },
-  {
-    name: "Copper wire",
-    metal: "Copper",
-    text: `Bare bright copper wire and conductor. Purity ${purity}.`,
-  },
-  {
     name: "Millberry",
     metal: "Copper",
     text: `Bare, bright, unalloyed copper wire with no insulation and no heavy burning. Purity ${purity}.`,
-  },
-  {
-    name: "Birch",
-    metal: "Copper",
-    text: `Unalloyed copper wire that is not bright and bare — light oxidation, mixed sizes, or small attachments. Purity ${purity}.`,
-  },
-  {
-    name: "Candy",
-    metal: "Copper",
-    text: `Heavy copper: busbar, plate, and clippings. Purity ${purity} when free of heavy attachments.`,
   },
   {
     name: "Telewire",
@@ -308,37 +266,12 @@ export const gradeTerms = [
   {
     name: "Enameled wire",
     metal: "Copper",
-    text: `Winding wire with the enamel still on it. Copper purity ${purity}.`,
+    text: `Winding wire with the enamel still on it — often traded with armature lots. Copper purity ${purity}.`,
   },
   {
-    name: "Insulated cable",
-    metal: "Copper",
-    text: `Copper still inside plastic or rubber. Recovered copper at purity ${purity}.`,
-  },
-  {
-    name: "Aluminium ingot",
+    name: "Aluminium scrap",
     metal: "Aluminium",
-    text: `Cast aluminium ingots for foundry and melt. Purity ${purity}.`,
-  },
-  {
-    name: "Extrusion",
-    metal: "Aluminium",
-    text: `Window and door profiles and other sections. Purity ${purity}.`,
-  },
-  {
-    name: "Used beverage cans",
-    metal: "Aluminium",
-    text: `Drinks cans, loose or baled. Aluminium purity ${purity} when free of contamination.`,
-  },
-  {
-    name: "Yellow brass",
-    metal: "Brass",
-    text: `Brass solids and hardware. Purity ${purity}.`,
-  },
-  {
-    name: "Mixed",
-    metal: "Non-ferrous",
-    text: "Copper, aluminium, and brass together, or a load that still needs sorting before a grade is fixed.",
+    text: `Quality-graded aluminium scrap for foundry and trade. Purity ${purity} where the metal allows.`,
   },
 ] as const;
 
@@ -346,99 +279,90 @@ export const faqs = [
   {
     question: "Do you publish copper or aluminium rates online?",
     answer:
-      "No. A rate is fixed after the lot is seen and weighed at the yard in Panipat. Two lots with the same name can still be different metal.",
+      "No. A rate is fixed after transparent on-site inspection and weighment at the Samalkha office. Two lots with the same name can still be different metal.",
   },
   {
     question: "Can I send a photograph and get a firm price?",
     answer:
-      "A photograph can start the conversation. It does not settle the grade or the rate. That waits for the metal on the floor.",
+      "A photograph can start the conversation. It does not settle the grade or the rate. That waits for the metal on site.",
   },
   {
-    question: "What metals does the yard take?",
+    question: "What materials does the office take?",
     answer:
-      "Copper ingots, copper wire, aluminium ingots, and related non-ferrous forms — millberry and other copper grades, cable, extrusion, cans, brass, and mixed lots. Products are supplied at 99.9%+ purity.",
+      "Copper and aluminium scrap — including millberry, telewire, armature copper, and graded aluminium. Materials are supplied at 99.9%+ purity with transparent inspection and accurate weighment.",
   },
   {
     question: "What purity do you supply?",
     answer:
-      "All products — copper ingot, copper wire, aluminium ingot, and the graded forms listed on the materials page — are supplied at 99.9%+ purity.",
+      "Copper and aluminium products are supplied at 99.9%+ purity where the graded lot allows.",
   },
   {
     question: "What should I say before I bring a load?",
     answer:
-      "The metal, the form or name you use, the condition, a rough quantity, and whether the lot is already at Panipat or still to be brought.",
-  },
-  {
-    question: "Do you buy unsorted or mixed lots?",
-    answer:
-      "Yes. The yard will say whether a lot is sorted first or priced as mixed. That decision is made from the material itself.",
+      "Whether it is copper or aluminium, the form (millberry, telewire, armature, or aluminium scrap), the condition, a rough quantity, and whether the lot is already at Samalkha or still to be brought.",
   },
   {
     question: "Where can I connect with you?",
     answer:
-      "The yard is in Samalkha, District Panipat (GT Karnal Road, near Different Gym, opposite Geeta Ashram). Sales offices are at NSP, Delhi 110034, and Rama Vihar, New Delhi 110081. Call +91 99278 48855, email parth@rastogiassociates.com, or use the contact page.",
+      "The office is in Samalkha, District Panipat (GT Karnal Road, near Different Gym, opposite Geeta Ashram). Sales offices are at Netaji Subhash Place, Delhi 110034, and Rama Vihar, New Delhi 110081 — Delhi NCR. GSTIN 06AAICV0763E1ZF. Call +91 99278 48855, email parth@rastogiassociates.com, or use the contact page.",
   },
   {
     question: "How do I send an enquiry?",
     answer:
-      "Call +91 99278 48855, email parth@rastogiassociates.com, or use the enquiry slip on the contact page. Copy it or open it in WhatsApp to the same number.",
+      "Call +91 99278 48855, email parth@rastogiassociates.com, WhatsApp the same number, or submit the enquiry form on the contact page.",
   },
 ] as const;
 
 export const industries = [
   {
     title: "Cable and wire",
-    text: "Bare copper, insulated cable, and aluminium conductor for works that draw wire or build cable.",
+    text: "Millberry and related bare copper for works that draw wire or build cable.",
+  },
+  {
+    title: "Telecom and communication",
+    text: "Telewire and recovered copper from telephone and data cable.",
   },
   {
     title: "Transformers and motors",
-    text: "Enameled winding wire and armature copper from coils, stators, and scrap motors.",
+    text: "Armature copper and enameled winding wire from coils, stators, and scrap motors.",
+  },
+  {
+    title: "Foundries and melting",
+    text: "Graded aluminium and copper lots for a melt that needs a known feed.",
   },
   {
     title: "Rod and rolling",
-    text: "Sorted wire and heavy copper for a melt that feeds rod and sheet.",
-  },
-  {
-    title: "Engineering shops",
-    text: "Busbar, plate, offcuts, and brass hardware from fabrication and maintenance.",
-  },
-  {
-    title: "Foundries",
-    text: "Cast aluminium, brass, and copper solids, judged on the floor before a rate is given.",
-  },
-  {
-    title: "Fabricators",
-    text: "Sheet, extrusion, and mixed offcuts from a job, taken as one lot or sorted first.",
+    text: "Sorted millberry and bright wire for a melt that feeds rod and conductor.",
   },
 ] as const;
 
 export const parties = [
   {
     title: "Workshops and factories",
-    text: "Offcuts, turnings, cable, and rejected sections from a job.",
+    text: "Copper and aluminium offcuts, telewire arisings, and armature windings from a job.",
   },
   {
     title: "Collectors and traders",
-    text: "Copper, aluminium, and brass already gathered, whether sorted or still mixed.",
+    text: "Copper and aluminium already gathered — millberry, telewire, armature, or mixed aluminium lots.",
   },
   {
     title: "Buyers of scrap",
-    text: "Traders and melting shops that take a graded non-ferrous lot.",
+    text: "Traders and melting shops that take a quality-graded copper or aluminium lot.",
   },
 ] as const;
 
 export const briefing = [
   {
     title: "Metal",
-    text: "Copper, aluminium, or a mix. If you are unsure, say what the piece was used for.",
+    text: "Copper or aluminium. If you are unsure, say what the piece was used for.",
   },
   {
     title: "Form",
-    text: "Millberry, birch, candy, cable, enameled wire, extrusion, cans, brass, or a mixed load.",
+    text: "Millberry, telewire, armature, enameled winding wire, or aluminium scrap.",
   },
   {
     title: "Condition",
-    text: "Clean or painted, any iron or plastic attached, any burning or oil.",
+    text: "Clean or burnt, any iron or plastic attached, any enamel or insulation left on.",
   },
   {
     title: "Quantity",
@@ -446,23 +370,16 @@ export const briefing = [
   },
   {
     title: "Where it is",
-    text: "Already at Panipat, or still to be brought to the yard.",
+    text: "Already at Samalkha, or still to be brought to the office.",
   },
 ] as const;
 
 export const materialOptions = [
-  "Copper ingot 99.9%+",
-  "Copper wire 99.9%+",
-  "Aluminium ingot 99.9%+",
   "Millberry copper",
-  "Birch or mixed copper wire",
-  "Candy / heavy copper",
   "Telewire",
-  "Armature or enameled copper",
-  "Insulated copper cable",
+  "Armature copper",
+  "Enameled winding wire",
   "Aluminium scrap",
-  "Brass",
-  "Mixed scrap",
   "Not sure yet",
 ] as const;
 
@@ -482,35 +399,15 @@ export const materials: {
     index: "01",
     name: "Copper",
     tone: "copper",
-    image: "/images/stock-copper-sheets.jpg",
-    alt: "Stacks of copper sheets on pallets",
-    summary: `Ingots, wire, millberry, birch, candy, cable, and windings — purity ${purity}.`,
+    image: "/images/stock-copper-wire.jpg",
+    alt: "Bare bright millberry copper wire",
+    summary: `Millberry, telewire, and armature copper — purity ${purity}.`,
     detail:
-      `Copper from the yard includes cast ingots, bare wire, and the trade grades the floor still uses. All copper products are supplied at ${purity} purity. Millberry is not birch, and enameled wire is not bare cable — the lot in front of us decides the grade.`,
+      `We deal in quality-graded copper with transparent inspection and accurate weighment. From millberry and telewire to armature copper, every lot is graded with care at the Samalkha office. All copper products are supplied at ${purity} purity.`,
     forms: [
-      {
-        name: "Copper ingot",
-        note: `Cast copper ingots for melting shops and traders. Clean feed for the furnace. Purity ${purity}.`,
-        purity,
-      },
-      {
-        name: "Copper wire",
-        note: `Bare bright copper wire and conductor in coils or lengths. Purity ${purity}.`,
-        purity,
-      },
       {
         name: "Millberry",
         note: `Bare, bright, unalloyed copper wire. No insulation and no heavy burning. Purity ${purity}.`,
-        purity,
-      },
-      {
-        name: "Birch",
-        note: `Unalloyed copper wire that is not bright and bare. Light oxidation or mixed sizes may still meet purity ${purity} once graded.`,
-        purity,
-      },
-      {
-        name: "Candy",
-        note: `Heavy copper: busbar, plate, and clippings. Purity ${purity} when free of heavy attachments.`,
         purity,
       },
       {
@@ -525,17 +422,7 @@ export const materials: {
       },
       {
         name: "Enameled wire",
-        note: `Winding wire with the enamel still on it. Copper content graded to purity ${purity}.`,
-        purity,
-      },
-      {
-        name: "Insulated cable",
-        note: `Copper still inside plastic or rubber. Recovered copper at purity ${purity}.`,
-        purity,
-      },
-      {
-        name: "Turnings",
-        note: `Borings from machine shops. Oil and iron fines are noted; copper purity ${purity} where the metal allows.`,
+        note: `Winding wire with the enamel still on it — traded with armature lots. Copper content graded to purity ${purity}.`,
         purity,
       },
     ],
@@ -545,19 +432,19 @@ export const materials: {
     index: "02",
     name: "Aluminium",
     tone: "alum",
-    image: "/images/stock-aluminium-cans.jpg",
-    alt: "Crushed aluminium beverage cans baled for recycling",
-    summary: `Ingots, extrusion, sheet, cast, cans, and conductor — purity ${purity}.`,
+    image: "/images/aluminium-scrap.jpg",
+    alt: "Graded aluminium scrap",
+    summary: `Quality-graded aluminium scrap — purity ${purity}.`,
     detail:
-      `Aluminium from the yard includes cast ingots and the forms traders bring in — sections, sheet, utensils, castings, cans, and cable. All aluminium products are supplied at ${purity} purity. Paint, iron inserts, and steel cores are graded with the lot.`,
+      `Aluminium scrap is inspected on site and weighed transparently at the Samalkha office. Paint, iron inserts, and mixed alloy lots are graded with the lot. Supplied at ${purity} purity where the metal allows.`,
     forms: [
       {
-        name: "Aluminium ingot",
-        note: `Cast aluminium ingots for foundries and melting shops. Clean feed for the melt. Purity ${purity}.`,
+        name: "Aluminium scrap",
+        note: `Graded aluminium for foundry and trade. Purity ${purity} where the metal allows.`,
         purity,
       },
       {
-        name: "Extrusion",
+        name: "Extrusion and section",
         note: `Window and door profiles and other sections. Purity ${purity} on the aluminium metal.`,
         purity,
       },
@@ -568,76 +455,8 @@ export const materials: {
       },
       {
         name: "Cast aluminium",
-        note: `Castings, wheels, and heavier pieces. Purity ${purity} where alloy and inserts allow.`,
+        note: `Castings and heavier pieces. Purity ${purity} where alloy and inserts allow.`,
         purity,
-      },
-      {
-        name: "Used beverage cans",
-        note: `Drinks cans, loose or baled. Aluminium purity ${purity} when free of steel and rubbish.`,
-        purity,
-      },
-      {
-        name: "Wire and cable",
-        note: `Aluminium conductor and cable. Purity ${purity} on the aluminium; steel cores are graded separately.`,
-        purity,
-      },
-    ],
-  },
-  {
-    id: "brass",
-    index: "03",
-    name: "Brass",
-    tone: "brass",
-    image: "/images/stock-copper-fittings.jpg",
-    alt: "Metal pipe fittings in copper and brass tones",
-    summary: `Hardware, yellow brass solids, and turnings — purity ${purity}.`,
-    detail:
-      `Brass comes with the copper trade and on its own: fittings, hardware, and machine turnings. All brass products are supplied at ${purity} purity. Iron and steel stuck to the brass are allowed for on the floor, not after the weight is agreed.`,
-    forms: [
-      {
-        name: "Yellow brass solids",
-        note: `Clean brass pieces without a heavy load of iron. Purity ${purity}.`,
-        purity,
-      },
-      {
-        name: "Brass hardware",
-        note: `Taps, valves, and other fittings. Purity ${purity} on the brass metal.`,
-        purity,
-      },
-      {
-        name: "Brass turnings",
-        note: `Machine turnings. Oil and steel fines are noted; brass purity ${purity}.`,
-        purity,
-      },
-      {
-        name: "Mixed brass",
-        note: `A lot that is brass but not one clean form. Graded to purity ${purity} where the metal allows.`,
-        purity,
-      },
-    ],
-  },
-  {
-    id: "mixed",
-    index: "04",
-    name: "Mixed scrap",
-    tone: "mixed",
-    image: "/images/stock-metal-pipes.jpg",
-    alt: "Mixed metal pipe scrap stacked in a yard",
-    summary: "Non-ferrous lots that still need a decision on the floor.",
-    detail:
-      "Not every load is one metal. Copper, aluminium, and brass sometimes arrive together, or as workshop arisings that still need a decision. Once sorted, each metal is graded toward 99.9%+ purity where the lot allows. The yard will say whether a lot is sorted or priced as mixed.",
-    forms: [
-      {
-        name: "Mixed non-ferrous",
-        note: "Copper, aluminium, and brass in one load, or a pile that has not been separated.",
-      },
-      {
-        name: "Industrial offcuts",
-        note: "Factory and workshop arisings, looked at piece by piece when the mix requires it.",
-      },
-      {
-        name: "Unsorted lots",
-        note: "A load that still needs a decision. The yard sorts it, or prices it as mixed, and says which.",
       },
     ],
   },
@@ -653,6 +472,8 @@ export const jsonLd = {
   url: siteUrl,
   telephone: company.phoneTel,
   email: company.email,
+  vatID: company.gstin,
+  taxID: company.gstin,
   logo: `${siteUrl}/images/shri-roop-logo-v3.png`,
   image: `${siteUrl}/images/shri-roop-logo-v3.png`,
   address: {
@@ -679,6 +500,10 @@ export const jsonLd = {
     {
       "@type": "City",
       name: "New Delhi",
+    },
+    {
+      "@type": "AdministrativeArea",
+      name: "Delhi NCR",
     },
   ],
   department: offices.map((office) => {
@@ -717,25 +542,14 @@ export const jsonLd = {
     };
   }),
   hasMap: mapsSearchUrl(),
-  associatedMedia: {
-    "@type": "DigitalDocument",
-    name: brochure.label,
-    description: brochure.summary,
-    url: `${siteUrl}${brochure.href}`,
-    encodingFormat: "application/pdf",
-  },
   knowsAbout: [
-    "Copper ingot",
-    "Copper wire",
-    "Aluminium ingot",
+    "Copper scrap",
+    "Aluminium scrap",
+    "Millberry copper",
+    "Telewire",
+    "Armature copper",
+    "Enameled winding wire",
     "99.9% purity copper",
     "99.9% purity aluminium",
-    "Copper scrap",
-    "Millberry copper",
-    "Birch copper",
-    "Candy copper",
-    "Aluminium scrap",
-    "Brass scrap",
-    "Non-ferrous scrap",
   ],
 };

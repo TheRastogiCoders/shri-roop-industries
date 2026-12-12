@@ -4,9 +4,13 @@ import {
   Noto_Sans_Devanagari,
   Plus_Jakarta_Sans,
 } from "next/font/google";
+import { CookieBanner } from "@/components/CookieBanner";
 import { FloatingActions } from "@/components/FloatingActions";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
+import { JsonLd } from "@/components/JsonLd";
+import { WelcomePopup } from "@/components/WelcomePopup";
+import { ogImage, seoDescription, websiteJsonLd } from "@/lib/schema";
 import { absoluteUrl, siteUrl } from "@/lib/seo";
 import { company, jsonLd } from "@/lib/site";
 import "./globals.css";
@@ -35,24 +39,19 @@ const hindi = Noto_Sans_Devanagari({
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: `${company.shortName} · Copper & Aluminium Scrap`,
-    template: `%s · ${company.shortName}`,
+    default: `${company.shortName} | Copper & Aluminium Scrap`,
+    template: `%s | ${company.shortName}`,
   },
-  description: company.description,
+  description: seoDescription,
   applicationName: company.shortName,
   authors: [{ name: company.legalName, url: siteUrl }],
   creator: company.legalName,
   publisher: company.legalName,
-  keywords: [
-    "Shri Roop Industries",
-    "copper scrap Panipat",
-    "aluminium scrap Panipat",
-    "brass scrap Haryana",
-    "millberry copper",
-    "non-ferrous scrap",
-    "GT Karnal Road scrap yard",
-  ],
   category: "business",
+  icons: {
+    icon: [{ url: "/favicon.svg", type: "image/svg+xml" }],
+  },
+  manifest: "/manifest.webmanifest",
   alternates: {
     canonical: "/",
     types: {
@@ -62,28 +61,31 @@ export const metadata: Metadata = {
         { url: absoluteUrl("/llms-full.txt"), title: "llms-full.txt" },
       ],
     },
+    languages: {
+      "en-IN": absoluteUrl("/"),
+    },
   },
   openGraph: {
-    title: `${company.shortName} · Copper & Aluminium Scrap`,
-    description: company.description,
+    title: `${company.shortName} | Copper & Aluminium Scrap`,
+    description: seoDescription,
     url: siteUrl,
     locale: "en_IN",
     type: "website",
     siteName: company.shortName,
     images: [
       {
-        url: "/images/shri-roop-logo-v3.png",
-        width: 1541,
-        height: 471,
-        alt: company.legalName,
+        url: ogImage.url,
+        width: ogImage.width,
+        height: ogImage.height,
+        alt: ogImage.alt,
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: `${company.shortName} · Copper & Aluminium Scrap`,
-    description: company.description,
-    images: ["/images/shri-roop-logo-v3.png"],
+    title: `${company.shortName} | Copper & Aluminium Scrap`,
+    description: seoDescription,
+    images: [ogImage.url],
   },
   robots: {
     index: true,
@@ -93,11 +95,14 @@ export const metadata: Metadata = {
       follow: true,
       "max-image-preview": "large",
       "max-snippet": -1,
+      "max-video-preview": -1,
     },
   },
   other: {
-    "geo.region": "IN-DL",
-    "geo.placename": "Delhi, New Delhi",
+    "geo.region": "IN-HR",
+    "geo.placename": "Samalkha, Panipat, Haryana",
+    "geo.position": "29.2333;76.9333",
+    ICBM: "29.2333, 76.9333",
   },
 };
 
@@ -129,12 +134,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <main id="content">{children}</main>
         <Footer />
         <FloatingActions />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c"),
-          }}
-        />
+        <CookieBanner />
+        <WelcomePopup />
+        <JsonLd data={jsonLd} />
+        <JsonLd data={websiteJsonLd()} />
       </body>
     </html>
   );

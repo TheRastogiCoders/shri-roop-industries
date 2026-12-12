@@ -1,10 +1,9 @@
 import Link from "next/link";
-import { BrochureLink } from "@/components/BrochureLink";
 import { DealSteps } from "@/components/DealSteps";
 import { MetalPhoto } from "@/components/MetalPhoto";
 import { PageHero } from "@/components/PageHero";
 import { pageMetadata } from "@/lib/metadata";
-import { brochure, company, parties, yardPhoto } from "@/lib/site";
+import { company, officePhoto, parties } from "@/lib/site";
 
 export const metadata = pageMetadata("/about");
 
@@ -13,8 +12,10 @@ export default function AboutPage() {
     <>
       <PageHero
         kicker="About"
-        title="A private limited company, with offices in Delhi."
-        lede="Shri Roop Industries deals in copper and aluminium scrap. Connect through the sales office at NSP, or the office at Rama Vihar."
+        title="Copper and aluminium, settled with clarity."
+        lede={`${company.shortName} deals in copper and aluminium scrap from Samalkha, with sales offices across Delhi NCR. Quality-graded materials, transparent inspection, accurate weighment.`}
+        breadcrumbLabel="About"
+        breadcrumbPath="/about"
       />
 
       <section className="section">
@@ -25,22 +26,22 @@ export default function AboutPage() {
             </p>
             <div className="measure">
               <p>
-                {company.legalName} buys and supplies non-ferrous scrap. Lots
-                are received, looked at, weighed, and settled in the trade.
-                Connect through the Delhi offices on the contact page.
+                {company.legalName} buys and supplies copper and aluminium
+                scrap. Lots are received, looked at, weighed, and settled with
+                care. Connect through the Delhi NCR offices on the contact
+                page.
               </p>
               <p>
-                The day-to-day trade is the ordinary work of a non-ferrous
-                yard: millberry and other copper grades, cable, sheet,
-                extrusion, brass, and mixed scrap, graded for metal and for
-                whatever is attached to it.
+                From Millberry and Telewire to Armature copper — and graded
+                aluminium — we focus on straightforward transactions and
+                dependable business relationships. GSTIN {company.gstin}.
               </p>
             </div>
           </div>
           <figure className="yard-figure">
             <MetalPhoto
-              src={yardPhoto.src}
-              alt={yardPhoto.alt}
+              src={officePhoto.src}
+              alt={officePhoto.alt}
               sizes="(max-width: 1180px) 100vw, 1180px"
               className="photo-frame yard-photo"
             />
@@ -53,7 +54,7 @@ export default function AboutPage() {
           <p className="kicker">
             <span>02</span> The counter
           </p>
-          <h2>Who the yard deals with.</h2>
+          <h2>Who the office deals with.</h2>
           <div className="parties">
             {parties.map((party) => (
               <article key={party.title}>
@@ -70,10 +71,10 @@ export default function AboutPage() {
           <p className="kicker">
             <span>03</span> Settlement
           </p>
-          <h2>How a lot moves.</h2>
+          <h2>Graded with care. Settled with clarity.</h2>
           <p className="measure">
-            Nothing is priced from a photograph alone. The metal has to be on
-            the floor.
+            Nothing is priced from a photograph alone. Transparent inspection
+            and accurate weighment decide the lot.
           </p>
           <DealSteps />
         </div>
@@ -86,20 +87,18 @@ export default function AboutPage() {
           </p>
           <div className="measure">
             <p>
-              Connect through the sales office at NSP, Delhi, or the office at
-              Rama Vihar, New Delhi. The addresses, a map, and an enquiry slip
-              are on the contact page.
+              Connect through the sales office at Netaji Subhash Place, Delhi,
+              or the office at Rama Vihar, New Delhi. The addresses, GSTIN, a
+              map, and an enquiry form are on the contact page.
             </p>
             <div className="actions">
-              <BrochureLink className="btn btn-ink" label="Download brochure" />
-              <Link className="btn btn-line" href="/contact">
-                Contact
+              <Link className="btn btn-ink" href="/contact">
+                Contact Our Team
               </Link>
               <Link className="btn btn-line" href="/materials">
-                Materials
+                Explore Our Materials
               </Link>
             </div>
-            <p className="fine brochure-note">{brochure.summary}</p>
           </div>
         </div>
       </section>

@@ -1,7 +1,8 @@
-import { BrochureLink } from "@/components/BrochureLink";
 import { EnquiryForm } from "@/components/EnquiryForm";
+import { JsonLd } from "@/components/JsonLd";
 import { PageHero } from "@/components/PageHero";
 import { pageMetadata } from "@/lib/metadata";
+import { contactPageJsonLd } from "@/lib/schema";
 import {
   company,
   mapsEmbedUrl,
@@ -11,16 +12,19 @@ import {
 
 export const metadata = pageMetadata("/contact");
 
-const yard = offices.find((office) => office.id === "samalkha")!;
+const samalkha = offices.find((office) => office.id === "samalkha")!;
 const delhiOffices = offices.filter((office) => office.id !== "samalkha");
 
 export default function ContactPage() {
   return (
     <>
+      <JsonLd data={contactPageJsonLd()} />
       <PageHero
         kicker="Contact"
-        title="Come to the Samalkha yard."
-        lede="This is the visit address for the metal. Delhi offices are for sales talk. Call, WhatsApp, or send an enquiry slip."
+        title="Visit the Samalkha office."
+        lede="Bring copper or aluminium to Samalkha for on-site inspection and transparent weighment. Delhi NCR offices are for sales talk. Call, WhatsApp, or send an enquiry."
+        breadcrumbLabel="Contact"
+        breadcrumbPath="/contact"
       />
 
       <section className="section">
@@ -28,9 +32,9 @@ export default function ContactPage() {
           <div className="plate">
             <p className="kicker kicker-on-dark">Visit address</p>
             <address className="office-block office-featured">
-              <p className="office-label">{yard.label}</p>
+              <p className="office-label">{samalkha.label}</p>
               <p className="address-lines">
-                {yard.lines.map((line) => (
+                {samalkha.lines.map((line) => (
                   <span key={line}>
                     {line}
                     <br />
@@ -39,9 +43,9 @@ export default function ContactPage() {
               </p>
               <a
                 className="link-arrow light"
-                href={mapsSearchUrl(yard.mapsQuery)}
+                href={mapsSearchUrl(samalkha.mapsQuery)}
               >
-                Open yard directions
+                Open office directions
               </a>
             </address>
 
@@ -74,6 +78,9 @@ export default function ContactPage() {
             <p className="contact-email">
               <a href={`mailto:${company.email}`}>{company.email}</a>
             </p>
+            <p className="contact-email">
+              GSTIN <span>{company.gstin}</span>
+            </p>
             <div className="actions">
               <a className="btn btn-copper" href={`tel:${company.phoneTel}`}>
                 Call
@@ -89,11 +96,10 @@ export default function ContactPage() {
               <a className="btn btn-ghost" href={`mailto:${company.email}`}>
                 Email
               </a>
-              <BrochureLink className="btn btn-ghost" label="Brochure" />
             </div>
             <p className="fine">
-              Bring the metal to Samalkha. Use NSP or Rama Vihar when you need
-              the Delhi counter. The firm brochure is available as a PDF.
+              Bring the metal to the Samalkha office. Use Netaji Subhash Place
+              or Rama Vihar when you need the Delhi counter.
             </p>
           </div>
           <EnquiryForm />
@@ -103,19 +109,19 @@ export default function ContactPage() {
       <section className="section map-section">
         <div className="wrap">
           <p className="kicker">
-            <span>01</span> Yard map
+            <span>01</span> Office map
           </p>
-          <h2>Samalkha visit address on the map.</h2>
+          <h2>Samalkha office on the map.</h2>
           <div className="map-wrap">
             <iframe
-              title="Map of the Shri Roop Industries yard in Samalkha, Panipat"
-              src={mapsEmbedUrl(yard.mapsQuery)}
+              title="Map of the Shri Roop Industries office in Samalkha, Panipat"
+              src={mapsEmbedUrl(samalkha.mapsQuery)}
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
             />
             <p className="map-caption">
               GT Karnal Road, Samalkha, District Panipat, Haryana – 132101.
-              Near Different Gym, opposite Geeta Ashram.
+              Near Different Gym, opposite Geeta Ashram. GSTIN {company.gstin}.
             </p>
           </div>
         </div>

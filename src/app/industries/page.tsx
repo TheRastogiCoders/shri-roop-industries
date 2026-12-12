@@ -13,7 +13,9 @@ export default function IndustriesPage() {
       <PageHero
         kicker="Industries"
         title="The trades that use this metal, and the trades that bring it back."
-        lede="Cable works, motor shops, foundries, and fabricators both buy sorted non-ferrous lots and send scrap out. The yard at Panipat sits in that loop."
+        lede="Cable works, telecom, motor shops, foundries, and rod mills both buy graded copper and aluminium lots and send scrap out. The Samalkha office sits in that loop."
+        breadcrumbLabel="Industries"
+        breadcrumbPath="/industries"
       />
 
       <section className="section">
@@ -21,12 +23,11 @@ export default function IndustriesPage() {
           <p className="kicker">
             <span>01</span> Where it goes
           </p>
-          <h2>Copper, aluminium, and brass, by the trade that needs them.</h2>
+          <h2>Copper and aluminium, by the trade that needs them.</h2>
           <p className="measure">
             {company.shortName} does not publish a monthly tonnage. What can
-            be supplied is the metal that has been seen, graded, and weighed
-            at the yard. The same rule applies to a lot a workshop wants to
-            sell.
+            be supplied is the metal that has been inspected, graded, and
+            weighed at the office — with clarity at every step.
           </p>
           <ul className="grade-photos floor-photos">
             {gallery.map((photo) => (
@@ -50,20 +51,19 @@ export default function IndustriesPage() {
         <div className="wrap prose-grid">
           <div>
             <p className="kicker">
-              <span>02</span> Names on the floor
+              <span>02</span> Names on site
             </p>
             <h2>Ask for the grade, then bring the metal.</h2>
           </div>
           <div className="measure">
             <p>
-              Millberry, birch, candy, telewire, armature, and enameled copper
-              are different parcels. So are aluminium extrusion, used drinks
-              cans, and brass hardware. Use the name you know. The floor will
-              match it to the lot, or tell you it is mixed.
+              Millberry, telewire, armature, and aluminium scrap are different
+              parcels. Use the name you know. The office will match it to the
+              lot after on-site inspection.
             </p>
             <p>
               A photograph can start the conversation. The grade and the rate
-              wait until the metal is at Panipat.
+              wait until the metal is at Samalkha.
             </p>
             <div className="actions">
               <Link className="btn btn-ink" href="/grades">
@@ -73,7 +73,7 @@ export default function IndustriesPage() {
                 Process
               </Link>
               <Link className="btn btn-line" href="/contact">
-                Enquiry slip
+                Contact Our Team
               </Link>
             </div>
           </div>
