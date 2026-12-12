@@ -25,12 +25,9 @@ export function LegalDocument({ doc }: { doc: LegalDoc }) {
         <div className="wrap legal-layout">
           <p className="legal-updated">Last updated: {legalUpdated}</p>
           <div className="legal-sections">
-            {doc.sections.map((section, index) => (
+            {doc.sections.map((section) => (
               <article className="legal-section" key={section.title}>
-                <p className="kicker">
-                  <span>{String(index + 1).padStart(2, "0")}</span>
-                  {section.title}
-                </p>
+                <p className="kicker">{section.title}</p>
                 {section.paragraphs.map((paragraph, paragraphIndex) => (
                   <p key={`${section.title}-${paragraphIndex}`}>{paragraph}</p>
                 ))}

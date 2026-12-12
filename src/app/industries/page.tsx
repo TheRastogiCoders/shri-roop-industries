@@ -21,7 +21,7 @@ export default function IndustriesPage() {
       <section className="section">
         <div className="wrap">
           <p className="kicker">
-            <span>01</span> Where it goes
+            Where it goes
           </p>
           <h2>Copper and aluminium, by the trade that needs them.</h2>
           <p className="measure">
@@ -51,7 +51,7 @@ export default function IndustriesPage() {
         <div className="wrap prose-grid">
           <div>
             <p className="kicker">
-              <span>02</span> Names on site
+              Names on site
             </p>
             <h2>Ask for the grade, then bring the metal.</h2>
           </div>

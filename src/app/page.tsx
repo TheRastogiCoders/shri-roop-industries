@@ -107,7 +107,7 @@ export default function HomePage() {
         <div className="wrap intro-grid">
           <div>
             <p className="kicker">
-              <span>01</span> The house
+              The house
             </p>
             <h2>The metal is graded at this office.</h2>
           </div>
@@ -134,7 +134,7 @@ export default function HomePage() {
           <div className="section-head">
             <div>
               <p className="kicker kicker-on-dark">
-                <span>02</span> On site
+                On site
               </p>
               <h2>What the office takes.</h2>
             </div>
@@ -158,7 +158,6 @@ export default function HomePage() {
                   />
                 )}
                 <div>
-                  <p className="metal-index">{material.index}</p>
                   <h3>{material.name}</h3>
                   <p>{material.summary}</p>
                   <ul className="chip-list">
@@ -178,7 +177,7 @@ export default function HomePage() {
           <div className="section-head">
             <div>
               <p className="kicker">
-                <span>03</span> Industries
+                Industries
               </p>
               <h2>Where this metal is used.</h2>
             </div>
@@ -197,7 +196,7 @@ export default function HomePage() {
       <section className="section">
         <div className="wrap">
           <p className="kicker">
-            <span>04</span> A deal
+            A deal
           </p>
           <div className="section-head">
             <h2>How a lot is settled.</h2>
@@ -236,7 +235,7 @@ export default function HomePage() {
       <section className="section band-dark yard">
         <div className="wrap">
           <p className="kicker kicker-on-dark">
-            <span>05</span> The offices
+            The offices
           </p>
           <h2>Connect in Delhi.</h2>
           <p className="measure">

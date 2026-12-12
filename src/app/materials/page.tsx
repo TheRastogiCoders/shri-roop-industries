@@ -23,7 +23,7 @@ export default function MaterialsPage() {
       <section className="section" id="products">
         <div className="wrap">
           <p className="kicker">
-            <span>01</span> Lead products
+            Lead products
           </p>
           <h2>What we deal in, at {purity} purity.</h2>
           <p className="measure">
@@ -53,7 +53,7 @@ export default function MaterialsPage() {
       <section className="section grade-section band-sand">
         <div className="wrap">
           <p className="kicker">
-            <span>02</span> On site
+            On site
           </p>
           <h2>Forms the office sees.</h2>
           <ul className="grade-photos">
@@ -84,10 +84,7 @@ export default function MaterialsPage() {
         >
           <div className="wrap material-layout">
             <div className="material-sticky">
-              <p className="kicker">
-                <span>{material.index}</span>
-                Material
-              </p>
+              <p className="kicker">Material</p>
               <h2>{material.name}</h2>
               <p className="product-purity material-purity">Purity {purity}</p>
               {material.image && material.alt ? (
@@ -128,14 +125,13 @@ export default function MaterialsPage() {
         <div className="wrap prose-grid">
           <div>
             <p className="kicker">
-              <span>03</span> Before you come
+              Before you come
             </p>
             <h2>What to tell the office.</h2>
           </div>
           <ol className="check-list">
-            {briefing.map((item, index) => (
+            {briefing.map((item) => (
               <li key={item.title}>
-                <span>0{index + 1}</span>
                 <div>
                   <h3>{item.title}</h3>
                   <p>{item.text}</p>
@@ -149,7 +145,7 @@ export default function MaterialsPage() {
       <section className="section band-dark">
         <div className="wrap prose-grid">
           <p className="kicker kicker-on-dark">
-            <span>04</span> Rates
+            Rates
           </p>
           <div>
             <h2>A rate is not listed here.</h2>

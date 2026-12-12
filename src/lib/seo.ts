@@ -258,7 +258,7 @@ export function buildLlmsFullTxt() {
     .join("\n");
 
   const stepBlocks = dealSteps
-    .map((step) => `${step.number}. **${step.title}**: ${step.text}`)
+    .map((step) => `**${step.title}**: ${step.text}`)
     .join("\n");
 
   const briefingBlocks = briefing

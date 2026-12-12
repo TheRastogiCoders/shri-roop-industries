@@ -109,7 +109,7 @@ export default function ContactPage() {
       <section className="section map-section">
         <div className="wrap">
           <p className="kicker">
-            <span>01</span> Office map
+            Office map
           </p>
           <h2>Samalkha office on the map.</h2>
           <div className="map-wrap">

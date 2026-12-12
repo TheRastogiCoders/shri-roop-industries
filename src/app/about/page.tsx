@@ -22,7 +22,7 @@ export default function AboutPage() {
         <div className="wrap">
           <div className="prose-grid">
             <p className="kicker">
-              <span>01</span> The firm
+              The firm
             </p>
             <div className="measure">
               <p>
@@ -52,7 +52,7 @@ export default function AboutPage() {
       <section className="section">
         <div className="wrap">
           <p className="kicker">
-            <span>02</span> The counter
+            The counter
           </p>
           <h2>Who the office deals with.</h2>
           <div className="parties">
@@ -69,7 +69,7 @@ export default function AboutPage() {
       <section className="section band-sand">
         <div className="wrap">
           <p className="kicker">
-            <span>03</span> Settlement
+            Settlement
           </p>
           <h2>Graded with care. Settled with clarity.</h2>
           <p className="measure">
@@ -83,7 +83,7 @@ export default function AboutPage() {
       <section className="section">
         <div className="wrap prose-grid">
           <p className="kicker">
-            <span>04</span> Visit
+            Visit
           </p>
           <div className="measure">
             <p>

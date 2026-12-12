@@ -34,7 +34,7 @@ export default function FaqPage() {
       <section className="section">
         <div className="wrap">
           <p className="kicker">
-            <span>01</span> Answers
+            Answers
           </p>
           <h2>Before you bring a load.</h2>
           <div className="faq-list">
@@ -51,7 +51,7 @@ export default function FaqPage() {
       <section className="section band-dark">
         <div className="wrap prose-grid">
           <p className="kicker kicker-on-dark">
-            <span>02</span> Still unsure
+            Still unsure
           </p>
           <div>
             <h2>Send an enquiry, or read the process.</h2>

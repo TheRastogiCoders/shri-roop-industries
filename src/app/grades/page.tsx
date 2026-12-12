@@ -19,7 +19,7 @@ export default function GradesPage() {
       <section className="section">
         <div className="wrap">
           <p className="kicker">
-            <span>01</span> Glossary
+            Glossary
           </p>
           <h2>Call it by the name you know.</h2>
           <p className="measure">
@@ -44,7 +44,7 @@ export default function GradesPage() {
         <div className="wrap prose-grid">
           <div>
             <p className="kicker">
-              <span>02</span> Detail
+              Detail
             </p>
             <h2>Forms and notes by metal.</h2>
           </div>

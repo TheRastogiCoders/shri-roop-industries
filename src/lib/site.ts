@@ -211,22 +211,18 @@ export const yardPhoto = officePhoto;
 
 export const dealSteps = [
   {
-    number: "01",
     title: "Offer",
     text: "Say whether the lot is copper or aluminium, millberry, telewire, armature, or aluminium scrap, and roughly how much there is. A photograph can start the conversation.",
   },
   {
-    number: "02",
     title: "Inspection",
     text: "On-site inspection at the Samalkha office looks at the metal, what is attached to it, and whether the lot is one form or several.",
   },
   {
-    number: "03",
     title: "Weighment",
     text: "Transparent weighment is taken at the office. The quantity in the settlement is that weight.",
   },
   {
-    number: "04",
     title: "Settlement",
     text: "The rate is agreed for the lot that was seen and weighed. Graded with care. Settled with clarity.",
   },
@@ -385,7 +381,6 @@ export const materialOptions = [
 
 export const materials: {
   id: string;
-  index: string;
   name: string;
   tone: MaterialTone;
   image?: string;
@@ -396,7 +391,6 @@ export const materials: {
 }[] = [
   {
     id: "copper",
-    index: "01",
     name: "Copper",
     tone: "copper",
     image: "/images/stock-copper-wire.jpg",
@@ -429,7 +423,6 @@ export const materials: {
   },
   {
     id: "aluminium",
-    index: "02",
     name: "Aluminium",
     tone: "alum",
     image: "/images/aluminium-scrap.jpg",

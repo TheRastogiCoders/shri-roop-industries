@@ -20,7 +20,7 @@ export default function ProcessPage() {
       <section className="section">
         <div className="wrap">
           <p className="kicker">
-            <span>01</span> The steps
+            The steps
           </p>
           <h2>How a lot is settled.</h2>
           <p className="measure">
@@ -34,7 +34,7 @@ export default function ProcessPage() {
       <section className="section band-sand">
         <div className="wrap">
           <p className="kicker">
-            <span>02</span> On site
+            On site
           </p>
           <h2>What decides the grade.</h2>
           <div className="parties">
@@ -52,14 +52,13 @@ export default function ProcessPage() {
         <div className="wrap prose-grid">
           <div>
             <p className="kicker">
-              <span>03</span> Before you come
+              Before you come
             </p>
             <h2>What to tell the office.</h2>
           </div>
           <ol className="check-list">
-            {briefing.map((item, index) => (
+            {briefing.map((item) => (
               <li key={item.title}>
-                <span>0{index + 1}</span>
                 <div>
                   <h3>{item.title}</h3>
                   <p>{item.text}</p>
@@ -73,7 +72,7 @@ export default function ProcessPage() {
       <section className="section band-dark">
         <div className="wrap prose-grid">
           <p className="kicker kicker-on-dark">
-            <span>04</span> Next
+            Next
           </p>
           <div>
             <h2>Send an enquiry, or read the names.</h2>
