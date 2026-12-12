@@ -38,7 +38,7 @@ export function Breadcrumbs({
           })}
         </ol>
         <span className="sr-only">
-          {company.shortName} — {current}
+          {company.shortName}, {current}
         </span>
       </nav>
       <JsonLd data={breadcrumbJsonLd(items)} />

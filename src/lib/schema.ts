@@ -5,7 +5,7 @@ export const ogImage = {
   url: "/images/stock-copper-wire.jpg",
   width: 1200,
   height: 800,
-  alt: `${company.shortName} — copper and aluminium scrap, Samalkha and Delhi NCR`,
+  alt: `${company.shortName}, copper and aluminium scrap, Samalkha and Delhi NCR`,
 } as const;
 
 export const seoDescription =

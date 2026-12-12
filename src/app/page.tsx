@@ -98,7 +98,7 @@ export default function HomePage() {
           </div>
           <div>
             <dt>Offices</dt>
-            <dd>Netaji Subhash Place — Rama Vihar</dd>
+            <dd>Netaji Subhash Place, Rama Vihar</dd>
           </div>
         </dl>
       </section>
@@ -113,7 +113,7 @@ export default function HomePage() {
           </div>
           <div className="intro-copy">
             <p>
-              {company.legalName} deals in copper and aluminium scrap —
+              {company.legalName} deals in copper and aluminium scrap:
               quality-graded materials with transparent inspection and accurate
               weighment at the Samalkha office.
             </p>
@@ -204,7 +204,7 @@ export default function HomePage() {
           </div>
           <p className="measure">
             Graded with care. Settled with clarity. Rates are fixed at the
-            office after inspection and weighment — not listed on this website.
+            office after inspection and weighment, not listed on this website.
           </p>
           <ul className="grade-photos floor-photos">
             {gallery.map((photo) => (

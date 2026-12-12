@@ -120,7 +120,7 @@ export default function ContactPage() {
               referrerPolicy="no-referrer-when-downgrade"
             />
             <p className="map-caption">
-              GT Karnal Road, Samalkha, District Panipat, Haryana – 132101.
+              GT Karnal Road, Samalkha, District Panipat, Haryana, 132101.
               Near Different Gym, opposite Geeta Ashram. GSTIN {company.gstin}.
             </p>
           </div>

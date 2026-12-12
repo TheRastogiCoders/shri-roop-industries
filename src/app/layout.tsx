@@ -131,6 +131,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           Skip to content
         </a>
         <Header />
+        <div className="site-header-spacer" aria-hidden="true" />
         <main id="content">{children}</main>
         <Footer />
         <FloatingActions />

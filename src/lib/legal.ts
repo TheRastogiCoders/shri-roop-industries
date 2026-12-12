@@ -92,7 +92,7 @@ export const privacyDoc: LegalDoc = {
     {
       title: "Your choices",
       paragraphs: [
-        "You may ask us what personal information we hold about you from an enquiry, request a correction, or ask us to stop using it for follow-up — subject to any legal retention need. Contact us using the details below.",
+        "You may ask us what personal information we hold about you from an enquiry, request a correction, or ask us to stop using it for follow-up, subject to any legal retention need. Contact us using the details below.",
       ],
     },
     {
@@ -132,7 +132,7 @@ export const termsDoc: LegalDoc = {
     {
       title: "What this site is for",
       paragraphs: [
-        "This website describes our copper and aluminium trade — millberry, telewire, armature copper, and graded aluminium — and how to reach our offices. It is informational. It is not an online shop and does not list live rates.",
+        "This website describes our copper and aluminium trade, millberry, telewire, armature copper, and graded aluminium, and how to reach our offices. It is informational. It is not an online shop and does not list live rates.",
       ],
     },
     {

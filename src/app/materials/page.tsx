@@ -15,7 +15,7 @@ export default function MaterialsPage() {
       <PageHero
         kicker="Materials"
         title="Copper and aluminium, graded with care."
-        lede={`Quality-graded scrap at ${purity} purity — from Millberry and Telewire to Armature copper, plus aluminium. Transparent inspection and accurate weighment at Samalkha.`}
+        lede={`Quality-graded scrap at ${purity} purity, from Millberry and Telewire to Armature copper, plus aluminium. Transparent inspection and accurate weighment at Samalkha.`}
         breadcrumbLabel="Materials"
         breadcrumbPath="/materials"
       />
@@ -156,7 +156,7 @@ export default function MaterialsPage() {
             <p className="hero-lede measure rate-note">
               Purity is {purity} across copper and aluminium grades. Rates
               still move with the day. The office prices what it can see and
-              weigh — transparent inspection, accurate weighment.
+              weigh, with transparent inspection and accurate weighment.
             </p>
             <div className="actions">
               <Link className="btn btn-copper" href="/contact">

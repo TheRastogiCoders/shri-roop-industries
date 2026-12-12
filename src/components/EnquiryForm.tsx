@@ -32,12 +32,12 @@ function oneLine(value: string) {
 
 function buildMessage(values: Fields) {
   return [
-    "Enquiry — Shri Roop Industries Pvt. Ltd.",
+    "Enquiry: Shri Roop Industries Pvt. Ltd.",
     `Name: ${oneLine(values.name)}`,
     `Phone: ${oneLine(values.phone)}`,
     `Material: ${oneLine(values.material)}`,
     `Approximate quantity: ${oneLine(values.quantity) || "Not stated"}`,
-    `Note: ${values.message.trim() || "—"}`,
+    `Note: ${values.message.trim() || "None"}`,
   ].join("\n");
 }
 
@@ -107,7 +107,7 @@ export function EnquiryForm() {
         },
         body: JSON.stringify({
           access_key: ACCESS_KEY,
-          subject: `Enquiry from ${oneLine(fields.name)} — ${oneLine(fields.material)}`,
+          subject: `Enquiry from ${oneLine(fields.name)}, ${oneLine(fields.material)}`,
           from_name: company.shortName,
           name: oneLine(fields.name),
           phone: oneLine(fields.phone),

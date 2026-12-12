@@ -42,7 +42,6 @@ html {
   scroll-behavior: smooth;
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
-  overflow-x: clip;
 }
 
 body {
@@ -248,18 +247,31 @@ p {
 }
 
 .site-header {
-  position: sticky;
+  position: fixed;
   top: 0;
-  z-index: 30;
+  left: 0;
+  right: 0;
+  width: 100%;
+  z-index: 45;
   min-height: var(--header);
   display: flex;
   align-items: center;
-  padding-top: env(safe-area-inset-top);
+  padding-top: env(safe-area-inset-top, 0px);
   padding-inline: clamp(1rem, 3.2vw, 3.125rem);
-  background: rgba(244, 251, 244, 0.95);
+  background: rgba(244, 251, 244, 0.98);
   color: var(--ink);
   border-bottom: 1px solid rgba(27, 107, 46, 0.16);
   backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  /* Keeps the bar pinned on iOS while the page scrolls */
+  transform: translateZ(0);
+  -webkit-transform: translateZ(0);
+}
+
+.site-header-spacer {
+  height: var(--header);
+  flex-shrink: 0;
+  pointer-events: none;
 }
 
 .site-header .wrap {
@@ -1393,7 +1405,7 @@ p {
 }
 
 .faq-item[open] summary::after {
-  content: "–";
+  content: "-";
 }
 
 .faq-item summary:hover {
@@ -2118,10 +2130,14 @@ body.cookies-open .float-actions {
 
   .site-header {
     height: auto;
+    align-items: flex-start;
   }
 
   .site-header.is-open {
     border-bottom-color: rgba(196, 98, 45, 0.35);
+    max-height: 100dvh;
+    overflow-y: auto;
+    overscroll-behavior: contain;
   }
 
   .header-bar {
@@ -2445,12 +2461,8 @@ body.cookies-open .float-actions {
     border-top: 1px solid var(--line);
   }
 
-  .spec-strip {
-    padding-inline: 0;
-  }
-
   .spec-strip div {
-    padding: 0.95rem 0;
+    padding: 0.95rem 1rem;
   }
 
   .metal-row .swatch,

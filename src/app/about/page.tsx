@@ -32,8 +32,8 @@ export default function AboutPage() {
                 page.
               </p>
               <p>
-                From Millberry and Telewire to Armature copper — and graded
-                aluminium — we focus on straightforward transactions and
+                From Millberry and Telewire to Armature copper, and graded
+                aluminium, we focus on straightforward transactions and
                 dependable business relationships. GSTIN {company.gstin}.
               </p>
             </div>

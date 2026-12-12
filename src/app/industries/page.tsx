@@ -27,7 +27,7 @@ export default function IndustriesPage() {
           <p className="measure">
             {company.shortName} does not publish a monthly tonnage. What can
             be supplied is the metal that has been inspected, graded, and
-            weighed at the office — with clarity at every step.
+            weighed at the office, with clarity at every step.
           </p>
           <ul className="grade-photos floor-photos">
             {gallery.map((photo) => (

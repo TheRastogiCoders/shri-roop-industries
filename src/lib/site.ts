@@ -27,13 +27,13 @@ export const company = {
 export const offices = [
   {
     id: "samalkha",
-    label: "Samalkha office — visit",
+    label: "Samalkha office (visit)",
     lines: [
       "Khewat No. 1193, Khasra No. 70",
       "NH-44, Near Different Gym",
       "Opposite Geeta Ashram",
       "GT Karnal Road, Samalkha",
-      "District Panipat, Haryana — 132101",
+      "District Panipat, Haryana, 132101",
       "India",
     ],
     mapsQuery:
@@ -41,11 +41,11 @@ export const offices = [
   },
   {
     id: "nsp",
-    label: "Sales Office — Netaji Subhash Place",
+    label: "Sales Office, Netaji Subhash Place",
     lines: [
       "Netaji Subhash Place",
       "Sales Office",
-      "Delhi — 110034",
+      "Delhi, 110034",
       "India",
     ],
     mapsQuery: "Netaji Subhash Place, Delhi 110034",
@@ -53,7 +53,7 @@ export const offices = [
   {
     id: "rama-vihar",
     label: "Office",
-    lines: ["Rama Vihar", "New Delhi — 110081", "India"],
+    lines: ["Rama Vihar", "New Delhi, 110081", "India"],
     mapsQuery: "Rama Vihar, New Delhi 110081",
   },
 ] as const;
@@ -128,7 +128,7 @@ export const products = [
     alt: "Bare bright millberry copper wire",
     summary: "Bare, bright, unalloyed copper wire with no insulation.",
     detail:
-      "Millberry is bare bright copper wire — no insulation and no heavy burning. Supplied at 99.9%+ purity. Graded with care at the Samalkha office; weight and grade are fixed from the lot itself.",
+      "Millberry is bare bright copper wire, no insulation and no heavy burning. Supplied at 99.9%+ purity. Graded with care at the Samalkha office; weight and grade are fixed from the lot itself.",
   },
   {
     id: "telewire",
@@ -164,7 +164,7 @@ export const products = [
     alt: "Graded aluminium scrap",
     summary: "Quality-graded aluminium scrap for foundry and trade.",
     detail:
-      "Aluminium scrap graded at the Samalkha office with the same care as our copper lots — inspected on site, weighed transparently, and settled with clarity at 99.9%+ purity where the metal allows.",
+      "Aluminium scrap graded at the Samalkha office with the same care as our copper lots, inspected on site, weighed transparently, and settled with clarity at 99.9%+ purity where the metal allows.",
   },
 ] as const;
 
@@ -206,14 +206,14 @@ export const officePhoto = {
   alt: "Industrial metal work connected with the Samalkha office",
 } as const;
 
-/** @deprecated Use officePhoto — kept as alias for older imports */
+/** @deprecated Use officePhoto, kept as alias for older imports */
 export const yardPhoto = officePhoto;
 
 export const dealSteps = [
   {
     number: "01",
     title: "Offer",
-    text: "Say whether the lot is copper or aluminium — millberry, telewire, armature, or aluminium scrap — and roughly how much there is. A photograph can start the conversation.",
+    text: "Say whether the lot is copper or aluminium, millberry, telewire, armature, or aluminium scrap, and roughly how much there is. A photograph can start the conversation.",
   },
   {
     number: "02",
@@ -266,7 +266,7 @@ export const gradeTerms = [
   {
     name: "Enameled wire",
     metal: "Copper",
-    text: `Winding wire with the enamel still on it — often traded with armature lots. Copper purity ${purity}.`,
+    text: `Winding wire with the enamel still on it, often traded with armature lots. Copper purity ${purity}.`,
   },
   {
     name: "Aluminium scrap",
@@ -289,7 +289,7 @@ export const faqs = [
   {
     question: "What materials does the office take?",
     answer:
-      "Copper and aluminium scrap — including millberry, telewire, armature copper, and graded aluminium. Materials are supplied at 99.9%+ purity with transparent inspection and accurate weighment.",
+      "Copper and aluminium scrap, including millberry, telewire, armature copper, and graded aluminium. Materials are supplied at 99.9%+ purity with transparent inspection and accurate weighment.",
   },
   {
     question: "What purity do you supply?",
@@ -304,7 +304,7 @@ export const faqs = [
   {
     question: "Where can I connect with you?",
     answer:
-      "The office is in Samalkha, District Panipat (GT Karnal Road, near Different Gym, opposite Geeta Ashram). Sales offices are at Netaji Subhash Place, Delhi 110034, and Rama Vihar, New Delhi 110081 — Delhi NCR. GSTIN 06AAICV0763E1ZF. Call +91 99278 48855, email parth@rastogiassociates.com, or use the contact page.",
+      "The office is in Samalkha, District Panipat (GT Karnal Road, near Different Gym, opposite Geeta Ashram). Sales offices are at Netaji Subhash Place, Delhi 110034, and Rama Vihar, New Delhi 110081, Delhi NCR. GSTIN 06AAICV0763E1ZF. Call +91 99278 48855, email parth@rastogiassociates.com, or use the contact page.",
   },
   {
     question: "How do I send an enquiry?",
@@ -343,7 +343,7 @@ export const parties = [
   },
   {
     title: "Collectors and traders",
-    text: "Copper and aluminium already gathered — millberry, telewire, armature, or mixed aluminium lots.",
+    text: "Copper and aluminium already gathered, millberry, telewire, armature, or mixed aluminium lots.",
   },
   {
     title: "Buyers of scrap",
@@ -401,7 +401,7 @@ export const materials: {
     tone: "copper",
     image: "/images/stock-copper-wire.jpg",
     alt: "Bare bright millberry copper wire",
-    summary: `Millberry, telewire, and armature copper — purity ${purity}.`,
+    summary: `Millberry, telewire, and armature copper, purity ${purity}.`,
     detail:
       `We deal in quality-graded copper with transparent inspection and accurate weighment. From millberry and telewire to armature copper, every lot is graded with care at the Samalkha office. All copper products are supplied at ${purity} purity.`,
     forms: [
@@ -422,7 +422,7 @@ export const materials: {
       },
       {
         name: "Enameled wire",
-        note: `Winding wire with the enamel still on it — traded with armature lots. Copper content graded to purity ${purity}.`,
+        note: `Winding wire with the enamel still on it, traded with armature lots. Copper content graded to purity ${purity}.`,
         purity,
       },
     ],
@@ -434,7 +434,7 @@ export const materials: {
     tone: "alum",
     image: "/images/aluminium-scrap.jpg",
     alt: "Graded aluminium scrap",
-    summary: `Quality-graded aluminium scrap — purity ${purity}.`,
+    summary: `Quality-graded aluminium scrap, purity ${purity}.`,
     detail:
       `Aluminium scrap is inspected on site and weighed transparently at the Samalkha office. Paint, iron inserts, and mixed alloy lots are graded with the lot. Supplied at ${purity} purity where the metal allows.`,
     forms: [

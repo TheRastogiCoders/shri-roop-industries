@@ -30,7 +30,8 @@ export function Footer() {
           </Link>
           <p className="footer-tagline">
             Copper and aluminium scrap at {purity} purity. Graded with care.
-            Settled with clarity — Samalkha office, sales across Delhi NCR.
+            Settled with clarity at the Samalkha office, with sales across Delhi
+            NCR.
           </p>
           <p className="hindi footer-hindi" lang="hi">
             {company.hindiName}
