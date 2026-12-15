@@ -146,7 +146,7 @@ export function EnquiryForm() {
     <div className="enquiry">
       <h2>Send an enquiry</h2>
       <p className="form-note">
-        Tell us what copper or aluminium you are bringing. We will reply by
+        Tell us what copper you are bringing. We will reply by
         phone or WhatsApp at {company.phoneDisplay}. A rate is confirmed only
         after on-site inspection and weighment at Panipat.
       </p>

@@ -39,7 +39,7 @@ const hindi = Noto_Sans_Devanagari({
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: `${company.shortName} | Copper & Aluminium Scrap`,
+    default: `${company.shortName} | Copper Scrap`,
     template: `%s | ${company.shortName}`,
   },
   description: seoDescription,
@@ -66,7 +66,7 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: `${company.shortName} | Copper & Aluminium Scrap`,
+    title: `${company.shortName} | Copper Scrap`,
     description: seoDescription,
     url: siteUrl,
     locale: "en_IN",
@@ -83,7 +83,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: `${company.shortName} | Copper & Aluminium Scrap`,
+    title: `${company.shortName} | Copper Scrap`,
     description: seoDescription,
     images: [ogImage.url],
   },

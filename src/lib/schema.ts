@@ -5,11 +5,11 @@ export const ogImage = {
   url: "/images/stock-copper-wire.jpg",
   width: 1200,
   height: 800,
-  alt: `${company.shortName}, copper and aluminium scrap, Panipat and Delhi NCR`,
+  alt: `${company.shortName}, copper scrap, Panipat and Delhi NCR`,
 } as const;
 
 export const seoDescription =
-  "Copper and aluminium scrap in Panipat & Delhi NCR. Millberry, telewire, armature copper and graded aluminium at 99.9%+ purity. Transparent inspection and weighment. GSTIN 06AAICV0763E1ZF.";
+  "Copper scrap in Panipat & Delhi NCR. Millberry, telewire and armature copper at 99.9%+ purity. Transparent inspection and weighment. GSTIN 06AAICV0763E1ZF.";
 
 export function websiteJsonLd() {
   return {
@@ -43,9 +43,9 @@ export function productListJsonLd() {
   return {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    name: "Copper and aluminium materials",
+    name: "Copper materials",
     description:
-      "Quality-graded copper and aluminium scrap from Shri Roop Industries",
+      "Quality-graded millberry, telewire and armature copper from Shri Roop Industries",
     numberOfItems: products.length,
     itemListElement: products.map((product, index) => ({
       "@type": "ListItem",
@@ -65,7 +65,7 @@ export function contactPageJsonLd() {
     name: `Contact ${company.shortName}`,
     url: absoluteUrl("/contact"),
     description:
-      "Contact Shri Roop Industries in Panipat or Delhi NCR for copper and aluminium scrap enquiries.",
+      "Contact Shri Roop Industries in Panipat or Delhi NCR for copper scrap enquiries.",
     mainEntity: { "@id": `${siteUrl}/#business` },
   };
 }

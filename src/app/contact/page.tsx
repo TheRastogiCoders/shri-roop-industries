@@ -22,7 +22,7 @@ export default function ContactPage() {
       <PageHero
         kicker="Contact"
         title="Visit the Panipat office."
-        lede="Bring copper or aluminium to Panipat for on-site inspection and transparent weighment. Delhi NCR offices are for sales talk. Call, WhatsApp, or send an enquiry."
+        lede="Bring millberry, telewire, or armature copper to Panipat for on-site inspection and transparent weighment. Delhi NCR offices are for sales talk. Call, WhatsApp, or send an enquiry."
         breadcrumbLabel="Contact"
         breadcrumbPath="/contact"
       />

@@ -45,7 +45,7 @@ export const privacyDoc: LegalDoc = {
     {
       title: "Who we are",
       paragraphs: [
-        `${company.legalName} (“we”, “us”) operates this website and deals in copper and aluminium scrap from offices in Panipat and Delhi NCR. This policy explains what personal information we handle when you browse the site or contact us.`,
+        `${company.legalName} (“we”, “us”) operates this website and deals in copper scrap from offices in Panipat and Delhi NCR. This policy explains what personal information we handle when you browse the site or contact us.`,
         `Governing law for this policy is the law of India. For questions, use the contact details at the end of this page.`,
       ],
     },
@@ -67,7 +67,7 @@ export const privacyDoc: LegalDoc = {
         "We use personal information only for business purposes related to enquiries and site operation.",
       ],
       bullets: [
-        "To respond to enquiries and follow up on copper or aluminium scrap lots.",
+        "To respond to enquiries and follow up on copper scrap lots.",
         "To arrange visits, weighment, or settlement conversations.",
         "To keep the website secure and working.",
         "To remember cookie consent and similar preferences on your device.",
@@ -114,11 +114,11 @@ export const termsDoc: LegalDoc = {
   mdPath: "/terms.md",
   title: "Terms of Use",
   kicker: "Legal",
-  lede: `The rules for using the ${company.shortName} website and for enquiries about copper and aluminium scrap.`,
+  lede: `The rules for using the ${company.shortName} website and for enquiries about copper scrap.`,
   description: `Terms of use for ${company.legalName}: website use, enquiries, grades, rates, and office dealings.`,
   keywords: [
     "Shri Roop Industries terms",
-    "copper aluminium scrap terms",
+    "copper scrap terms",
     "millberry enquiry terms",
   ],
   sections: [
@@ -132,7 +132,7 @@ export const termsDoc: LegalDoc = {
     {
       title: "What this site is for",
       paragraphs: [
-        "This website describes our copper and aluminium scrap business, millberry, telewire, armature copper, and graded aluminium, and how to reach our offices. It is informational. It is not an online shop and does not list live rates.",
+        "This website describes our copper scrap business, millberry, telewire and armature copper, and how to reach our offices. It is informational. It is not an online shop and does not list live rates.",
       ],
     },
     {

@@ -14,22 +14,20 @@ export default function MaterialsPage() {
       <JsonLd data={productListJsonLd()} />
       <PageHero
         kicker="Materials"
-        title="Copper and aluminium, graded with care."
-        lede={`Quality-graded scrap at ${purity} purity, from Millberry and Telewire to Armature copper, plus aluminium. Transparent inspection and accurate weighment at Panipat.`}
+        title="Copper scrap, graded with care."
+        lede={`Quality-graded copper at ${purity} purity: Millberry, Telewire, and Armature. Transparent inspection and accurate weighment at Panipat.`}
         breadcrumbLabel="Materials"
         breadcrumbPath="/materials"
       />
 
       <section className="section" id="products">
         <div className="wrap">
-          <p className="kicker">
-            Lead products
-          </p>
+          <p className="kicker">Products</p>
           <h2>What we deal in, at {purity} purity.</h2>
           <p className="measure">
-            Copper grades and aluminium scrap for workshops, collectors, and
-            melting shops. Every product on this page is graded with care and
-            settled with clarity.
+            Three copper grades for workshops, collectors, and melting shops:
+            Millberry, Telewire, and Armature. Every product on this page is
+            graded with care and settled with clarity.
           </p>
           <div className="product-grid">
             {products.map((product) => (
@@ -150,9 +148,9 @@ export default function MaterialsPage() {
           <div>
             <h2>A rate is not listed here.</h2>
             <p className="hero-lede measure rate-note">
-              Purity is {purity} across copper and aluminium grades. Rates
-              still move with the day. The office prices what it can see and
-              weigh, with transparent inspection and accurate weighment.
+              Purity is {purity} across copper grades. Rates still move with
+              the day. The office prices what it can see and weigh, with
+              transparent inspection and accurate weighment.
             </p>
             <div className="actions">
               <Link className="btn btn-copper" href="/contact">

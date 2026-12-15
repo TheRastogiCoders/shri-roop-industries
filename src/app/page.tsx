@@ -40,15 +40,15 @@ export default function HomePage() {
               {company.hindiName}
             </p>
             <h1>
-              Copper &amp; Aluminium.
+              Copper scrap.
               <br />
               <em>Graded with care. Settled with clarity.</em>
             </h1>
             <p className="hero-lede">
-              {company.legalName} deals in copper and aluminium scrap, offering
-              quality-graded materials with transparent inspection and accurate
-              weighment. From Millberry and Telewire to Armature copper, we
-              focus on straightforward transactions and dependable business
+              {company.legalName} deals in copper scrap, offering quality-graded
+              materials with transparent inspection and accurate weighment. From
+              Millberry and Telewire to Armature copper, we focus on
+              straightforward transactions and dependable business
               relationships.
             </p>
             <ul className="hero-points" aria-label="At a glance">
@@ -113,9 +113,9 @@ export default function HomePage() {
           </div>
           <div className="intro-copy">
             <p>
-              {company.legalName} deals in copper and aluminium scrap:
-              quality-graded materials with transparent inspection and accurate
-              weighment at the Panipat office.
+              {company.legalName} deals in copper scrap: quality-graded
+              materials with transparent inspection and accurate weighment at
+              the Panipat office.
             </p>
             <p>
               From Millberry and Telewire to Armature copper, we focus on
@@ -186,8 +186,8 @@ export default function HomePage() {
             </Link>
           </div>
           <p className="measure">
-            Graded copper and aluminium lots move into the industries that melt,
-            draw, wind, or recover them. Those same industries bring scrap back.
+            Graded copper lots move into the industries that melt, draw, wind,
+            or recover them. Those same industries bring scrap back.
           </p>
           <IndustryList />
         </div>

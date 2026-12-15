@@ -8,7 +8,7 @@ export const company = {
   shortName: "Shri Roop Industries",
   hindiName: "श्री रूप इंडस्ट्रीज प्राइवेट लिमिटेड",
   description:
-    "Copper and aluminium scrap in Panipat and Delhi NCR. Millberry, telewire, armature copper and graded aluminium at 99.9%+ purity with transparent inspection and accurate weighment.",
+    "Copper scrap in Panipat and Delhi NCR. Millberry, telewire and armature copper at 99.9%+ purity with transparent inspection and accurate weighment.",
   streetAddress:
     "Khewat No. 1193, Khasra No. 70, NH-44, Near Different Gym, Opposite Geeta Ashram, GT Karnal Road",
   locality: "Panipat",
@@ -85,7 +85,7 @@ export type MaterialTone = "copper" | "alum";
 export const purity = "99.9%+" as const;
 
 export const ticker = [
-  "Copper & aluminium scrap",
+  "Copper scrap",
   "Millberry 99.9%+",
   "Telewire 99.9%+",
   "Armature copper 99.9%+",
@@ -109,11 +109,11 @@ export const samples = [
     alt: "Copper telewire and communication cable",
   },
   {
-    metal: "Aluminium",
-    tone: "alum" as MaterialTone,
-    line: `Purity ${purity}. Graded aluminium scrap.`,
-    image: "/images/aluminium-scrap.jpg",
-    alt: "Graded aluminium scrap",
+    metal: "Armature",
+    tone: "copper" as MaterialTone,
+    line: `Purity ${purity}. Motors and windings.`,
+    image: "/images/enameled-wire.jpg",
+    alt: "Armature copper from motors and windings",
   },
 ] as const;
 
@@ -152,19 +152,7 @@ export const products = [
     alt: "Armature copper from motors and windings",
     summary: "Copper from motor armatures, stators, and related windings.",
     detail:
-      "Armature copper from motors, stators, and winding assemblies, including related enameled wire. Supplied at 99.9%+ purity. Paper, enamel, and iron attachments are allowed for on inspection.",
-  },
-  {
-    id: "aluminium",
-    name: "Aluminium scrap",
-    metal: "Aluminium",
-    tone: "alum" as MaterialTone,
-    purity,
-    image: "/images/aluminium-scrap.jpg",
-    alt: "Graded aluminium scrap",
-    summary: "Quality-graded aluminium scrap for foundry and melting.",
-    detail:
-      "Aluminium scrap graded at the Panipat office with the same care as our copper lots, inspected on site, weighed transparently, and settled with clarity at 99.9%+ purity where the metal allows.",
+      "Armature copper from motors, stators, and winding assemblies. Supplied at 99.9%+ purity. Paper, enamel, and iron attachments are allowed for on inspection.",
   },
 ] as const;
 
@@ -181,23 +169,8 @@ export const gallery = [
   },
   {
     src: "/images/enameled-wire.jpg",
-    alt: "Enameled winding wire and armature copper",
+    alt: "Armature copper from motors and windings",
     caption: "Armature",
-  },
-  {
-    src: "/images/aluminium-scrap.jpg",
-    alt: "Graded aluminium scrap",
-    caption: "Aluminium",
-  },
-  {
-    src: "/images/aluminium-ingot.jpg",
-    alt: "Aluminium metal ready for inspection",
-    caption: "Aluminium lot",
-  },
-  {
-    src: "/images/stock-copper-sheets.jpg",
-    alt: "Copper metal at the Panipat office",
-    caption: "Copper lot",
   },
 ] as const;
 
@@ -212,7 +185,7 @@ export const yardPhoto = officePhoto;
 export const dealSteps = [
   {
     title: "Offer",
-    text: "Say whether the lot is copper or aluminium, millberry, telewire, armature, or aluminium scrap, and roughly how much there is. A photograph can start the conversation.",
+    text: "Say whether the lot is millberry, telewire, or armature copper, and roughly how much there is. A photograph can start the conversation.",
   },
   {
     title: "Inspection",
@@ -235,11 +208,11 @@ export const processNotes = [
   },
   {
     title: "One name, many lots",
-    text: "Two loads called millberry or aluminium scrap can still be different metal. Paint, tin, iron, and burning change the grade even when the word is the same.",
+    text: "Two loads called millberry, telewire, or armature can still be different metal. Paint, tin, iron, and burning change the grade even when the word is the same.",
   },
   {
     title: "No card rate",
-    text: "This website does not list prices. Copper and aluminium move with the day, and the office prices what it can see and weigh.",
+    text: "This website does not list prices. Copper moves with the day, and the office prices what it can see and weigh.",
   },
 ] as const;
 
@@ -259,21 +232,11 @@ export const gradeTerms = [
     metal: "Copper",
     text: `Copper recovered from motor armatures and stator windings. Purity ${purity}.`,
   },
-  {
-    name: "Enameled wire",
-    metal: "Copper",
-    text: `Winding wire with the enamel still on it, often handled with armature lots. Copper purity ${purity}.`,
-  },
-  {
-    name: "Aluminium scrap",
-    metal: "Aluminium",
-    text: `Quality-graded aluminium scrap for foundry and melting. Purity ${purity} where the metal allows.`,
-  },
 ] as const;
 
 export const faqs = [
   {
-    question: "Do you publish copper or aluminium rates online?",
+    question: "Do you publish copper rates online?",
     answer:
       "No. A rate is fixed after transparent on-site inspection and weighment at the Panipat office. Two lots with the same name can still be different metal.",
   },
@@ -285,17 +248,17 @@ export const faqs = [
   {
     question: "What materials does the office take?",
     answer:
-      "Copper and aluminium scrap, including millberry, telewire, armature copper, and graded aluminium. Materials are supplied at 99.9%+ purity with transparent inspection and accurate weighment.",
+      "Copper scrap only: millberry, telewire, and armature copper. Materials are supplied at 99.9%+ purity with transparent inspection and accurate weighment.",
   },
   {
     question: "What purity do you supply?",
     answer:
-      "Copper and aluminium products are supplied at 99.9%+ purity where the graded lot allows.",
+      "Copper products are supplied at 99.9%+ purity where the graded lot allows.",
   },
   {
     question: "What should I say before I bring a load?",
     answer:
-      "Whether it is copper or aluminium, the form (millberry, telewire, armature, or aluminium scrap), the condition, a rough quantity, and whether the lot is already at Panipat or still to be brought.",
+      "The form (millberry, telewire, or armature), the condition, a rough quantity, and whether the lot is already at Panipat or still to be brought.",
   },
   {
     question: "Where can I connect with you?",
@@ -320,11 +283,11 @@ export const industries = [
   },
   {
     title: "Transformers and motors",
-    text: "Armature copper and enameled winding wire from coils, stators, and scrap motors.",
+    text: "Armature copper from coils, stators, and scrap motors.",
   },
   {
     title: "Foundries and melting",
-    text: "Graded aluminium and copper lots for a melt that needs a known feed.",
+    text: "Graded copper lots for a melt that needs a known feed.",
   },
   {
     title: "Rod and rolling",
@@ -335,26 +298,26 @@ export const industries = [
 export const parties = [
   {
     title: "Workshops and factories",
-    text: "Copper and aluminium offcuts, telewire arisings, and armature windings from a job.",
+    text: "Copper offcuts, telewire arisings, and armature windings from a job.",
   },
   {
     title: "Collectors and aggregators",
-    text: "Copper and aluminium already gathered, millberry, telewire, armature, or mixed aluminium lots.",
+    text: "Copper already gathered as millberry, telewire, or armature lots.",
   },
   {
     title: "Buyers of scrap",
-    text: "Melting shops and buyers that take a quality-graded copper or aluminium lot.",
+    text: "Melting shops and buyers that take a quality-graded copper lot.",
   },
 ] as const;
 
 export const briefing = [
   {
     title: "Metal",
-    text: "Copper or aluminium. If you are unsure, say what the piece was used for.",
+    text: "Copper. If you are unsure, say what the piece was used for.",
   },
   {
     title: "Form",
-    text: "Millberry, telewire, armature, enameled winding wire, or aluminium scrap.",
+    text: "Millberry, telewire, or armature copper.",
   },
   {
     title: "Condition",
@@ -374,8 +337,6 @@ export const materialOptions = [
   "Millberry copper",
   "Telewire",
   "Armature copper",
-  "Enameled winding wire",
-  "Aluminium scrap",
   "Not sure yet",
 ] as const;
 
@@ -412,43 +373,6 @@ export const materials: {
       {
         name: "Armature",
         note: `Copper from motor armatures and stator windings. Purity ${purity} after enamel and paper are allowed for.`,
-        purity,
-      },
-      {
-        name: "Enameled wire",
-        note: `Winding wire with the enamel still on it, often handled with armature lots. Copper content graded to purity ${purity}.`,
-        purity,
-      },
-    ],
-  },
-  {
-    id: "aluminium",
-    name: "Aluminium",
-    tone: "alum",
-    image: "/images/aluminium-scrap.jpg",
-    alt: "Graded aluminium scrap",
-    summary: `Quality-graded aluminium scrap, purity ${purity}.`,
-    detail:
-      `Aluminium scrap is inspected on site and weighed transparently at the Panipat office. Paint, iron inserts, and mixed alloy lots are graded with the lot. Supplied at ${purity} purity where the metal allows.`,
-    forms: [
-      {
-        name: "Aluminium scrap",
-        note: `Graded aluminium for foundry and melting. Purity ${purity} where the metal allows.`,
-        purity,
-      },
-      {
-        name: "Extrusion and section",
-        note: `Window and door profiles and other sections. Purity ${purity} on the aluminium metal.`,
-        purity,
-      },
-      {
-        name: "Sheet and utensil",
-        note: `Sheet offcuts, circles, and aluminium utensils. Purity ${purity}.`,
-        purity,
-      },
-      {
-        name: "Cast aluminium",
-        note: `Castings and heavier pieces. Purity ${purity} where alloy and inserts allow.`,
         purity,
       },
     ],
@@ -537,12 +461,9 @@ export const jsonLd = {
   hasMap: mapsSearchUrl(),
   knowsAbout: [
     "Copper scrap",
-    "Aluminium scrap",
     "Millberry copper",
     "Telewire",
     "Armature copper",
-    "Enameled winding wire",
     "99.9% purity copper",
-    "99.9% purity aluminium",
   ],
 };

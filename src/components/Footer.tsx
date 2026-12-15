@@ -12,7 +12,6 @@ const materials = [
   { href: "/materials#millberry", label: "Millberry" },
   { href: "/materials#telewire", label: "Telewire" },
   { href: "/materials#armature", label: "Armature" },
-  { href: "/materials#aluminium", label: "Aluminium" },
   { href: "/materials", label: "All materials" },
 ];
 
@@ -29,9 +28,8 @@ export function Footer() {
             <Logo className="footer-logo" />
           </Link>
           <p className="footer-tagline">
-            Copper and aluminium scrap at {purity} purity. Graded with care.
-            Settled with clarity at the Panipat office, with sales across Delhi
-            NCR.
+            Copper scrap at {purity} purity. Graded with care. Settled with
+            clarity at the Panipat office, with sales across Delhi NCR.
           </p>
           <p className="hindi footer-hindi" lang="hi">
             {company.hindiName}

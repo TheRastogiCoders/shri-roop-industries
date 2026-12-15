@@ -12,8 +12,8 @@ export default function AboutPage() {
     <>
       <PageHero
         kicker="About"
-        title="Copper and aluminium, settled with clarity."
-        lede={`${company.shortName} deals in copper and aluminium scrap from Panipat, with sales offices across Delhi NCR. Quality-graded materials, transparent inspection, accurate weighment.`}
+        title="Copper scrap, settled with clarity."
+        lede={`${company.shortName} deals in copper scrap from Panipat, with sales offices across Delhi NCR. Quality-graded materials, transparent inspection, accurate weighment.`}
         breadcrumbLabel="About"
         breadcrumbPath="/about"
       />
@@ -26,15 +26,14 @@ export default function AboutPage() {
             </p>
             <div className="measure">
               <p>
-                {company.legalName} buys and supplies copper and aluminium
-                scrap. Lots are received, looked at, weighed, and settled with
-                care. Connect through the Delhi NCR offices on the contact
-                page.
+                {company.legalName} buys and supplies copper scrap. Lots are
+                received, looked at, weighed, and settled with care. Connect
+                through the Delhi NCR offices on the contact page.
               </p>
               <p>
-                From Millberry and Telewire to Armature copper, and graded
-                aluminium, we focus on straightforward transactions and
-                dependable business relationships. GSTIN {company.gstin}.
+                From Millberry and Telewire to Armature copper, we focus on
+                straightforward transactions and dependable business
+                relationships. GSTIN {company.gstin}.
               </p>
             </div>
           </div>
