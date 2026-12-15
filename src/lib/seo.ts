@@ -146,7 +146,7 @@ export const pages: SitePage[] = [
     mdPath: "/contact.md",
     title: `Contact | Panipat & Delhi NCR | ${brand}`,
     description:
-      "Contact Shri Roop Industries: Panipat office on GT Karnal Road, Panipat, plus Netaji Subhash Place and Rama Vihar in Delhi NCR. Call +91 99278 48855.",
+      "Contact Shri Roop Industries: Panipat office on GT Karnal Road, plus Netaji Subhash Place and Rama Vihar in Delhi NCR. Call +91 99278 48855.",
     keywords: [
       "Shri Roop Industries phone number",
       "Panipat scrap office address",
