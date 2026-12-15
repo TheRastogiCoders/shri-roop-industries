@@ -182,12 +182,12 @@ export default function HomePage() {
               <h2>Where this metal is used.</h2>
             </div>
             <Link className="link-arrow" href="/industries">
-              The trades
+              Industries we serve
             </Link>
           </div>
           <p className="measure">
-            Graded copper and aluminium lots move into the trades that melt,
-            draw, wind, or recover them. Those same trades bring scrap back.
+            Graded copper and aluminium lots move into the industries that melt,
+            draw, wind, or recover them. Those same industries bring scrap back.
           </p>
           <IndustryList />
         </div>

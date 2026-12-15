@@ -12,7 +12,7 @@ export default function IndustriesPage() {
     <>
       <PageHero
         kicker="Industries"
-        title="The trades that use this metal, and the trades that bring it back."
+        title="Industries that use this metal, and the ones that bring it back."
         lede="Cable works, telecom, motor shops, foundries, and rod mills both buy graded copper and aluminium lots and send scrap out. The Samalkha office sits in that loop."
         breadcrumbLabel="Industries"
         breadcrumbPath="/industries"
@@ -23,7 +23,7 @@ export default function IndustriesPage() {
           <p className="kicker">
             Where it goes
           </p>
-          <h2>Copper and aluminium, by the trade that needs them.</h2>
+          <h2>Copper and aluminium, by the industry that needs them.</h2>
           <p className="measure">
             {company.shortName} does not publish a monthly tonnage. What can
             be supplied is the metal that has been inspected, graded, and

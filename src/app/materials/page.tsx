@@ -27,7 +27,7 @@ export default function MaterialsPage() {
           </p>
           <h2>What we deal in, at {purity} purity.</h2>
           <p className="measure">
-            Copper grades and aluminium scrap for workshops, traders, and
+            Copper grades and aluminium scrap for workshops, collectors, and
             melting shops. Every product on this page is graded with care and
             settled with clarity.
           </p>

@@ -78,7 +78,7 @@ export default function ProcessPage() {
             <h2>Send an enquiry, or read the names.</h2>
             <p className="hero-lede measure rate-note">
               Use the enquiry form if you are bringing a load. Use the grades
-              page if you want the trade names before you call.
+              page if you want the grade names before you call.
             </p>
             <div className="actions">
               <Link className="btn btn-copper" href="/contact">

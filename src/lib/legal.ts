@@ -86,7 +86,7 @@ export const privacyDoc: LegalDoc = {
     {
       title: "Retention",
       paragraphs: [
-        "Enquiry and correspondence records are kept as long as needed for the trade discussion, follow-up, and ordinary business record-keeping, then deleted or archived when no longer required.",
+        "Enquiry and correspondence records are kept as long as needed for the business discussion, follow-up, and ordinary business record-keeping, then deleted or archived when no longer required.",
       ],
     },
     {
@@ -132,7 +132,7 @@ export const termsDoc: LegalDoc = {
     {
       title: "What this site is for",
       paragraphs: [
-        "This website describes our copper and aluminium trade, millberry, telewire, armature copper, and graded aluminium, and how to reach our offices. It is informational. It is not an online shop and does not list live rates.",
+        "This website describes our copper and aluminium scrap business, millberry, telewire, armature copper, and graded aluminium, and how to reach our offices. It is informational. It is not an online shop and does not list live rates.",
       ],
     },
     {
@@ -144,7 +144,7 @@ export const termsDoc: LegalDoc = {
     {
       title: "Accuracy of site content",
       paragraphs: [
-        "We try to keep product descriptions and office details current. Content may change without notice. Photographs are illustrative. Trade names such as millberry or telewire describe grades; the lot itself decides the settlement.",
+        "We try to keep product descriptions and office details current. Content may change without notice. Photographs are illustrative. Grade names such as millberry or telewire describe grades; the lot itself decides the settlement.",
       ],
     },
     {

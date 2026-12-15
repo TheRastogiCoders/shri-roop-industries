@@ -162,7 +162,7 @@ export const products = [
     purity,
     image: "/images/aluminium-scrap.jpg",
     alt: "Graded aluminium scrap",
-    summary: "Quality-graded aluminium scrap for foundry and trade.",
+    summary: "Quality-graded aluminium scrap for foundry and melting.",
     detail:
       "Aluminium scrap graded at the Samalkha office with the same care as our copper lots, inspected on site, weighed transparently, and settled with clarity at 99.9%+ purity where the metal allows.",
   },
@@ -171,7 +171,7 @@ export const products = [
 export const gallery = [
   {
     src: "/images/stock-copper-wire.jpg",
-    alt: "Bare bright millberry copper wire ready for trade",
+    alt: "Bare bright millberry copper wire at the office",
     caption: "Millberry",
   },
   {
@@ -191,7 +191,7 @@ export const gallery = [
   },
   {
     src: "/images/aluminium-ingot.jpg",
-    alt: "Aluminium metal for trade",
+    alt: "Aluminium metal ready for inspection",
     caption: "Aluminium lot",
   },
   {
@@ -262,12 +262,12 @@ export const gradeTerms = [
   {
     name: "Enameled wire",
     metal: "Copper",
-    text: `Winding wire with the enamel still on it, often traded with armature lots. Copper purity ${purity}.`,
+    text: `Winding wire with the enamel still on it, often handled with armature lots. Copper purity ${purity}.`,
   },
   {
     name: "Aluminium scrap",
     metal: "Aluminium",
-    text: `Quality-graded aluminium scrap for foundry and trade. Purity ${purity} where the metal allows.`,
+    text: `Quality-graded aluminium scrap for foundry and melting. Purity ${purity} where the metal allows.`,
   },
 ] as const;
 
@@ -338,12 +338,12 @@ export const parties = [
     text: "Copper and aluminium offcuts, telewire arisings, and armature windings from a job.",
   },
   {
-    title: "Collectors and traders",
+    title: "Collectors and aggregators",
     text: "Copper and aluminium already gathered, millberry, telewire, armature, or mixed aluminium lots.",
   },
   {
     title: "Buyers of scrap",
-    text: "Traders and melting shops that take a quality-graded copper or aluminium lot.",
+    text: "Melting shops and buyers that take a quality-graded copper or aluminium lot.",
   },
 ] as const;
 
@@ -416,7 +416,7 @@ export const materials: {
       },
       {
         name: "Enameled wire",
-        note: `Winding wire with the enamel still on it, traded with armature lots. Copper content graded to purity ${purity}.`,
+        note: `Winding wire with the enamel still on it, often handled with armature lots. Copper content graded to purity ${purity}.`,
         purity,
       },
     ],
@@ -433,7 +433,7 @@ export const materials: {
     forms: [
       {
         name: "Aluminium scrap",
-        note: `Graded aluminium for foundry and trade. Purity ${purity} where the metal allows.`,
+        note: `Graded aluminium for foundry and melting. Purity ${purity} where the metal allows.`,
         purity,
       },
       {
