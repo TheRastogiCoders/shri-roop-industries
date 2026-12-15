@@ -8,10 +8,10 @@ export const company = {
   shortName: "Shri Roop Industries",
   hindiName: "श्री रूप इंडस्ट्रीज प्राइवेट लिमिटेड",
   description:
-    "Copper and aluminium scrap in Samalkha, Panipat and Delhi NCR. Millberry, telewire, armature copper and graded aluminium at 99.9%+ purity with transparent inspection and accurate weighment.",
+    "Copper and aluminium scrap in Panipat and Delhi NCR. Millberry, telewire, armature copper and graded aluminium at 99.9%+ purity with transparent inspection and accurate weighment.",
   streetAddress:
     "Khewat No. 1193, Khasra No. 70, NH-44, Near Different Gym, Opposite Geeta Ashram, GT Karnal Road",
-  locality: "Samalkha",
+  locality: "Panipat",
   district: "Panipat",
   region: "Haryana",
   postalCode: "132101",
@@ -26,18 +26,18 @@ export const company = {
 
 export const offices = [
   {
-    id: "samalkha",
-    label: "Samalkha office (visit)",
+    id: "panipat",
+    label: "Panipat office (visit)",
     lines: [
       "Khewat No. 1193, Khasra No. 70",
       "NH-44, Near Different Gym",
       "Opposite Geeta Ashram",
-      "GT Karnal Road, Samalkha",
-      "District Panipat, Haryana, 132101",
+      "GT Karnal Road, Panipat",
+      "Haryana, 132101",
       "India",
     ],
     mapsQuery:
-      "Near Different Gym, Opposite Geeta Ashram, GT Karnal Road, NH-44, Samalkha, Panipat, Haryana 132101",
+      "Near Different Gym, Opposite Geeta Ashram, GT Karnal Road, NH-44, Panipat, Haryana 132101",
   },
   {
     id: "nsp",
@@ -128,7 +128,7 @@ export const products = [
     alt: "Bare bright millberry copper wire",
     summary: "Bare, bright, unalloyed copper wire with no insulation.",
     detail:
-      "Millberry is bare bright copper wire, no insulation and no heavy burning. Supplied at 99.9%+ purity. Graded with care at the Samalkha office; weight and grade are fixed from the lot itself.",
+      "Millberry is bare bright copper wire, no insulation and no heavy burning. Supplied at 99.9%+ purity. Graded with care at the Panipat office; weight and grade are fixed from the lot itself.",
   },
   {
     id: "telewire",
@@ -164,7 +164,7 @@ export const products = [
     alt: "Graded aluminium scrap",
     summary: "Quality-graded aluminium scrap for foundry and melting.",
     detail:
-      "Aluminium scrap graded at the Samalkha office with the same care as our copper lots, inspected on site, weighed transparently, and settled with clarity at 99.9%+ purity where the metal allows.",
+      "Aluminium scrap graded at the Panipat office with the same care as our copper lots, inspected on site, weighed transparently, and settled with clarity at 99.9%+ purity where the metal allows.",
   },
 ] as const;
 
@@ -196,14 +196,14 @@ export const gallery = [
   },
   {
     src: "/images/stock-copper-sheets.jpg",
-    alt: "Copper metal at the Samalkha office",
+    alt: "Copper metal at the Panipat office",
     caption: "Copper lot",
   },
 ] as const;
 
 export const officePhoto = {
   src: "/images/stock-industrial-metal.jpg",
-  alt: "Industrial metal work connected with the Samalkha office",
+  alt: "Industrial metal work connected with the Panipat office",
 } as const;
 
 /** @deprecated Use officePhoto, kept as alias for older imports */
@@ -216,7 +216,7 @@ export const dealSteps = [
   },
   {
     title: "Inspection",
-    text: "On-site inspection at the Samalkha office looks at the metal, what is attached to it, and whether the lot is one form or several.",
+    text: "On-site inspection at the Panipat office looks at the metal, what is attached to it, and whether the lot is one form or several.",
   },
   {
     title: "Weighment",
@@ -275,7 +275,7 @@ export const faqs = [
   {
     question: "Do you publish copper or aluminium rates online?",
     answer:
-      "No. A rate is fixed after transparent on-site inspection and weighment at the Samalkha office. Two lots with the same name can still be different metal.",
+      "No. A rate is fixed after transparent on-site inspection and weighment at the Panipat office. Two lots with the same name can still be different metal.",
   },
   {
     question: "Can I send a photograph and get a firm price?",
@@ -295,12 +295,12 @@ export const faqs = [
   {
     question: "What should I say before I bring a load?",
     answer:
-      "Whether it is copper or aluminium, the form (millberry, telewire, armature, or aluminium scrap), the condition, a rough quantity, and whether the lot is already at Samalkha or still to be brought.",
+      "Whether it is copper or aluminium, the form (millberry, telewire, armature, or aluminium scrap), the condition, a rough quantity, and whether the lot is already at Panipat or still to be brought.",
   },
   {
     question: "Where can I connect with you?",
     answer:
-      "The office is in Samalkha, District Panipat (GT Karnal Road, near Different Gym, opposite Geeta Ashram). Sales offices are at Netaji Subhash Place, Delhi 110034, and Rama Vihar, New Delhi 110081, Delhi NCR. GSTIN 06AAICV0763E1ZF. Call +91 99278 48855, email parth@rastogiassociates.com, or use the contact page.",
+      "The office is in Panipat (GT Karnal Road, near Different Gym, opposite Geeta Ashram). Sales offices are at Netaji Subhash Place, Delhi 110034, and Rama Vihar, New Delhi 110081, Delhi NCR. GSTIN 06AAICV0763E1ZF. Call +91 99278 48855, email parth@rastogiassociates.com, or use the contact page.",
   },
   {
     question: "How do I send an enquiry?",
@@ -366,7 +366,7 @@ export const briefing = [
   },
   {
     title: "Where it is",
-    text: "Already at Samalkha, or still to be brought to the office.",
+    text: "Already at Panipat, or still to be brought to the office.",
   },
 ] as const;
 
@@ -397,7 +397,7 @@ export const materials: {
     alt: "Bare bright millberry copper wire",
     summary: `Millberry, telewire, and armature copper, purity ${purity}.`,
     detail:
-      `We deal in quality-graded copper with transparent inspection and accurate weighment. From millberry and telewire to armature copper, every lot is graded with care at the Samalkha office. All copper products are supplied at ${purity} purity.`,
+      `We deal in quality-graded copper with transparent inspection and accurate weighment. From millberry and telewire to armature copper, every lot is graded with care at the Panipat office. All copper products are supplied at ${purity} purity.`,
     forms: [
       {
         name: "Millberry",
@@ -429,7 +429,7 @@ export const materials: {
     alt: "Graded aluminium scrap",
     summary: `Quality-graded aluminium scrap, purity ${purity}.`,
     detail:
-      `Aluminium scrap is inspected on site and weighed transparently at the Samalkha office. Paint, iron inserts, and mixed alloy lots are graded with the lot. Supplied at ${purity} purity where the metal allows.`,
+      `Aluminium scrap is inspected on site and weighed transparently at the Panipat office. Paint, iron inserts, and mixed alloy lots are graded with the lot. Supplied at ${purity} purity where the metal allows.`,
     forms: [
       {
         name: "Aluminium scrap",
@@ -484,7 +484,7 @@ export const jsonLd = {
     },
     {
       "@type": "City",
-      name: "Samalkha",
+      name: "Panipat",
     },
     {
       "@type": "City",
@@ -501,9 +501,9 @@ export const jsonLd = {
   ],
   department: offices.map((office) => {
     const place =
-      office.id === "samalkha"
+      office.id === "panipat"
         ? {
-            locality: "Samalkha",
+            locality: "Panipat",
             region: "Haryana",
             postalCode: "132101",
           }

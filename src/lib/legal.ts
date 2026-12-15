@@ -39,13 +39,13 @@ export const privacyDoc: LegalDoc = {
   keywords: [
     "Shri Roop Industries privacy policy",
     "copper scrap enquiry privacy",
-    "Samalkha office privacy",
+    "Panipat office privacy",
   ],
   sections: [
     {
       title: "Who we are",
       paragraphs: [
-        `${company.legalName} (“we”, “us”) operates this website and deals in copper and aluminium scrap from offices in Samalkha and Delhi NCR. This policy explains what personal information we handle when you browse the site or contact us.`,
+        `${company.legalName} (“we”, “us”) operates this website and deals in copper and aluminium scrap from offices in Panipat and Delhi NCR. This policy explains what personal information we handle when you browse the site or contact us.`,
         `Governing law for this policy is the law of India. For questions, use the contact details at the end of this page.`,
       ],
     },
@@ -138,7 +138,7 @@ export const termsDoc: LegalDoc = {
     {
       title: "Enquiries are not binding offers",
       paragraphs: [
-        "Sending an enquiry, photograph, or message does not create a sale, purchase, or fixed price. Grade, quantity, and rate are decided after transparent on-site inspection and accurate weighment at our Samalkha office, unless we agree otherwise in writing.",
+        "Sending an enquiry, photograph, or message does not create a sale, purchase, or fixed price. Grade, quantity, and rate are decided after transparent on-site inspection and accurate weighment at our Panipat office, unless we agree otherwise in writing.",
       ],
     },
     {
@@ -206,7 +206,7 @@ export const cookiesDoc: LegalDoc = {
   keywords: [
     "Shri Roop Industries cookies",
     "cookie policy copper scrap site",
-    "accept cookies Samalkha",
+    "accept cookies Panipat",
   ],
   sections: [
     {

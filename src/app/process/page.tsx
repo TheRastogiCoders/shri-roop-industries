@@ -12,7 +12,7 @@ export default function ProcessPage() {
       <PageHero
         kicker="Process"
         title="Offer, inspection, weighment, settlement."
-        lede="Graded with care. Settled with clarity. A lot moves the same way every time, after transparent on-site inspection and accurate weighment at Samalkha."
+        lede="Graded with care. Settled with clarity. A lot moves the same way every time, after transparent on-site inspection and accurate weighment at Panipat."
         breadcrumbLabel="Process"
         breadcrumbPath="/process"
       />

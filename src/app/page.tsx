@@ -35,7 +35,7 @@ export default function HomePage() {
         </div>
         <div className="wrap hero-grid">
           <div className="hero-copy">
-            <p className="kicker kicker-on-dark">Samalkha · Delhi NCR</p>
+            <p className="kicker kicker-on-dark">Panipat · Delhi NCR</p>
             <p className="hero-hindi" lang="hi">
               {company.hindiName}
             </p>
@@ -115,7 +115,7 @@ export default function HomePage() {
             <p>
               {company.legalName} deals in copper and aluminium scrap:
               quality-graded materials with transparent inspection and accurate
-              weighment at the Samalkha office.
+              weighment at the Panipat office.
             </p>
             <p>
               From Millberry and Telewire to Armature copper, we focus on

@@ -58,7 +58,7 @@ export default function FaqPage() {
             <p className="hero-lede measure rate-note">
               The enquiry form takes a name, a phone, and the material. The
               process page shows how a lot is settled once it reaches the
-              Samalkha office.
+              Panipat office.
             </p>
             <div className="actions">
               <Link className="btn btn-copper" href="/contact">

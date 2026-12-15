@@ -34,11 +34,11 @@ export const pages: SitePage[] = [
     // Keep short so browser tabs show “Copper & Aluminium Scrap”, not “Copper &”.
     title: `${brand} | Copper & Aluminium Scrap`,
     description:
-      "Buy and sell copper and aluminium scrap in Samalkha, Panipat and Delhi NCR. Millberry, telewire, armature copper and graded aluminium at 99.9%+ purity with transparent weighment.",
+      "Buy and sell copper and aluminium scrap in Panipat and Delhi NCR. Millberry, telewire, armature copper and graded aluminium at 99.9%+ purity with transparent weighment.",
     keywords: [
       "copper scrap Panipat",
       "aluminium scrap Delhi NCR",
-      "millberry copper Samalkha",
+      "millberry copper Panipat",
       "telewire copper scrap",
       "armature copper scrap",
       "Shri Roop Industries",
@@ -53,7 +53,7 @@ export const pages: SitePage[] = [
     mdPath: "/materials.md",
     title: `Materials | Copper & Aluminium Scrap | ${brand}`,
     description:
-      "Explore copper and aluminium scrap materials at 99.9%+ purity, millberry, telewire, armature copper and graded aluminium from Shri Roop Industries, Samalkha.",
+      "Explore copper and aluminium scrap materials at 99.9%+ purity, millberry, telewire, armature copper and graded aluminium from Shri Roop Industries, Panipat.",
     keywords: [
       "millberry copper 99.9%",
       "telewire copper India",
@@ -70,7 +70,7 @@ export const pages: SitePage[] = [
     mdPath: "/grades.md",
     title: `Grade Names | Millberry, Telewire & Armature | ${brand}`,
     description:
-      "Understand millberry, telewire, armature and aluminium scrap grade names used at Shri Roop Industries before you bring a load to Samalkha.",
+      "Understand millberry, telewire, armature and aluminium scrap grade names used at Shri Roop Industries before you bring a load to Panipat.",
     keywords: [
       "millberry copper meaning",
       "telewire copper grade",
@@ -86,12 +86,12 @@ export const pages: SitePage[] = [
     mdPath: "/process.md",
     title: `Deal Process | Inspection & Weighment | ${brand}`,
     description:
-      "See how Shri Roop Industries inspects, weighs and settles copper and aluminium scrap at Samalkha, graded with care, settled with clarity.",
+      "See how Shri Roop Industries inspects, weighs and settles copper and aluminium scrap at Panipat, graded with care, settled with clarity.",
     keywords: [
       "copper scrap weighment Panipat",
       "aluminium scrap inspection",
       "how scrap deal works India",
-      "Samalkha scrap yard process",
+      "Panipat scrap yard process",
     ],
     changeFrequency: "monthly",
     priority: 0.85,
@@ -101,7 +101,7 @@ export const pages: SitePage[] = [
     mdPath: "/industries.md",
     title: `Industries | Cable, Motors & Foundries | ${brand}`,
     description:
-      "Copper and aluminium scrap for cable works, telecom, motors, foundries and rod mills, supplied by Shri Roop Industries from Samalkha and Delhi NCR.",
+      "Copper and aluminium scrap for cable works, telecom, motors, foundries and rod mills, supplied by Shri Roop Industries from Panipat and Delhi NCR.",
     keywords: [
       "copper scrap for cable industry",
       "motor winding copper scrap",
@@ -116,7 +116,7 @@ export const pages: SitePage[] = [
     mdPath: "/faq.md",
     title: `FAQ | Copper & Aluminium Scrap | ${brand}`,
     description:
-      "FAQ on copper and aluminium scrap rates, photographs, purity, mixed lots and contacting Shri Roop Industries in Samalkha, Panipat.",
+      "FAQ on copper and aluminium scrap rates, photographs, purity, mixed lots and contacting Shri Roop Industries in Panipat.",
     keywords: [
       "copper scrap rate online India",
       "aluminium scrap FAQ Panipat",
@@ -131,12 +131,12 @@ export const pages: SitePage[] = [
     mdPath: "/about.md",
     title: `About Us | Copper & Aluminium Scrap | ${brand}`,
     description:
-      "About Shri Roop Industries Pvt. Ltd., copper and aluminium scrap company in Samalkha, Panipat with sales offices in Delhi NCR. GSTIN 06AAICV0763E1ZF.",
+      "About Shri Roop Industries Pvt. Ltd., copper and aluminium scrap company in Panipat with sales offices in Delhi NCR. GSTIN 06AAICV0763E1ZF.",
     keywords: [
       "Shri Roop Industries Pvt. Ltd.",
       "copper scrap company Panipat",
       "aluminium scrap Delhi NCR",
-      "Samalkha scrap office",
+      "Panipat scrap office",
     ],
     changeFrequency: "monthly",
     priority: 0.7,
@@ -144,12 +144,12 @@ export const pages: SitePage[] = [
   {
     path: "/contact",
     mdPath: "/contact.md",
-    title: `Contact | Samalkha & Delhi NCR | ${brand}`,
+    title: `Contact | Panipat & Delhi NCR | ${brand}`,
     description:
-      "Contact Shri Roop Industries: Samalkha office on GT Karnal Road, Panipat, plus Netaji Subhash Place and Rama Vihar in Delhi NCR. Call +91 99278 48855.",
+      "Contact Shri Roop Industries: Panipat office on GT Karnal Road, Panipat, plus Netaji Subhash Place and Rama Vihar in Delhi NCR. Call +91 99278 48855.",
     keywords: [
       "Shri Roop Industries phone number",
-      "Samalkha scrap office address",
+      "Panipat scrap office address",
       "GT Karnal Road NH-44 Panipat",
       "Netaji Subhash Place copper scrap",
       "GSTIN 06AAICV0763E1ZF",
@@ -215,7 +215,7 @@ export function buildLlmsTxt() {
 
 > ${company.description}
 
-${company.shortName} (${company.hindiName}) deals in copper and aluminium scrap from its office in Samalkha, District Panipat, with sales offices across Delhi NCR. GSTIN ${company.gstin}. Quality-graded materials with transparent inspection and accurate weighment, graded with care, settled with clarity.
+${company.shortName} (${company.hindiName}) deals in copper and aluminium scrap from its office in Panipat, with sales offices across Delhi NCR. GSTIN ${company.gstin}. Quality-graded materials with transparent inspection and accurate weighment, graded with care, settled with clarity.
 
 Prefer the Markdown pages linked below over scraping the HTML site. For a single long context, use [llms-full.txt](${absoluteUrl("/llms-full.txt")}).
 
@@ -225,7 +225,7 @@ ${pageLinks}
 
 ## Company
 
-- [Contact and offices](${absoluteUrl("/contact.md")}): Samalkha office, Netaji Subhash Place sales office, Rama Vihar office, GST, and how to enquire.
+- [Contact and offices](${absoluteUrl("/contact.md")}): Panipat office, Netaji Subhash Place sales office, Rama Vihar office, GST, and how to enquire.
 - [About](${absoluteUrl("/about.md")}): Company form and how the office works.
 - [Privacy Policy](${absoluteUrl("/privacy.md")})
 - [Terms of Use](${absoluteUrl("/terms.md")})
@@ -363,7 +363,7 @@ Source HTML: ${absoluteUrl(page.path)}
 export function buildHomeMarkdown() {
   const page = getPage("/")!;
   return markdownEscape(`${pageHeader(page)}
-${company.shortName} deals in copper and aluminium scrap from its office in Samalkha, with sales offices across Delhi NCR. From Millberry and Telewire to Armature copper, graded with care, settled with clarity. GSTIN ${company.gstin}.
+${company.shortName} deals in copper and aluminium scrap from its office in Panipat, with sales offices across Delhi NCR. From Millberry and Telewire to Armature copper, graded with care, settled with clarity. GSTIN ${company.gstin}.
 
 ## Materials overview
 
@@ -461,7 +461,7 @@ ${parties.map((item) => `- **${item.title}**: ${item.text}`).join("\n")}
 export function buildAboutMarkdown() {
   const page = getPage("/about")!;
   return markdownEscape(`${pageHeader(page)}
-${company.shortName} deals in copper and aluminium scrap from the Samalkha office, with sales offices across Delhi NCR. GSTIN ${company.gstin}.
+${company.shortName} deals in copper and aluminium scrap from the Panipat office, with sales offices across Delhi NCR. GSTIN ${company.gstin}.
 
 ## Parties the office works with
 

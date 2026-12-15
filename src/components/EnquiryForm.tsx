@@ -148,7 +148,7 @@ export function EnquiryForm() {
       <p className="form-note">
         Tell us what copper or aluminium you are bringing. We will reply by
         phone or WhatsApp at {company.phoneDisplay}. A rate is confirmed only
-        after on-site inspection and weighment at Samalkha.
+        after on-site inspection and weighment at Panipat.
       </p>
       <form onSubmit={onSubmit} noValidate>
         <input

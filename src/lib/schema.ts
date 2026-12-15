@@ -5,11 +5,11 @@ export const ogImage = {
   url: "/images/stock-copper-wire.jpg",
   width: 1200,
   height: 800,
-  alt: `${company.shortName}, copper and aluminium scrap, Samalkha and Delhi NCR`,
+  alt: `${company.shortName}, copper and aluminium scrap, Panipat and Delhi NCR`,
 } as const;
 
 export const seoDescription =
-  "Copper and aluminium scrap in Samalkha, Panipat & Delhi NCR. Millberry, telewire, armature copper and graded aluminium at 99.9%+ purity. Transparent inspection and weighment. GSTIN 06AAICV0763E1ZF.";
+  "Copper and aluminium scrap in Panipat & Delhi NCR. Millberry, telewire, armature copper and graded aluminium at 99.9%+ purity. Transparent inspection and weighment. GSTIN 06AAICV0763E1ZF.";
 
 export function websiteJsonLd() {
   return {
@@ -65,7 +65,7 @@ export function contactPageJsonLd() {
     name: `Contact ${company.shortName}`,
     url: absoluteUrl("/contact"),
     description:
-      "Contact Shri Roop Industries in Samalkha, Panipat or Delhi NCR for copper and aluminium scrap enquiries.",
+      "Contact Shri Roop Industries in Panipat or Delhi NCR for copper and aluminium scrap enquiries.",
     mainEntity: { "@id": `${siteUrl}/#business` },
   };
 }

@@ -7,7 +7,7 @@ export default function NotFound() {
         <p className="kicker kicker-on-dark">404</p>
         <h1>This page is not on the site.</h1>
         <p className="hero-lede">
-          The office is still at Samalkha. The address you opened is not.
+          The office is still at Panipat. The address you opened is not.
         </p>
         <div className="actions">
           <Link className="btn btn-copper" href="/">

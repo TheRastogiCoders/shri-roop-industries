@@ -15,7 +15,7 @@ export default function MaterialsPage() {
       <PageHero
         kicker="Materials"
         title="Copper and aluminium, graded with care."
-        lede={`Quality-graded scrap at ${purity} purity, from Millberry and Telewire to Armature copper, plus aluminium. Transparent inspection and accurate weighment at Samalkha.`}
+        lede={`Quality-graded scrap at ${purity} purity, from Millberry and Telewire to Armature copper, plus aluminium. Transparent inspection and accurate weighment at Panipat.`}
         breadcrumbLabel="Materials"
         breadcrumbPath="/materials"
       />

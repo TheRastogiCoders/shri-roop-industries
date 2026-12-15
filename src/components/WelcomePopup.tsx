@@ -94,7 +94,7 @@ export function WelcomePopup() {
         <h2 id={titleId}>{company.shortName}</h2>
         <p>
           Copper and aluminium scrap at {purity} purity, graded with care,
-          settled with clarity at our Samalkha office. Call{" "}
+          settled with clarity at our Panipat office. Call{" "}
           {company.phoneDisplay}.
         </p>
         <div className="site-popup-actions">

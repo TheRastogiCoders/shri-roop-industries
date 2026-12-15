@@ -30,7 +30,7 @@ export function Footer() {
           </Link>
           <p className="footer-tagline">
             Copper and aluminium scrap at {purity} purity. Graded with care.
-            Settled with clarity at the Samalkha office, with sales across Delhi
+            Settled with clarity at the Panipat office, with sales across Delhi
             NCR.
           </p>
           <p className="hindi footer-hindi" lang="hi">
@@ -126,7 +126,7 @@ export function Footer() {
         <div className="wrap footer-base">
           <p className="footer-copy">© 2026 {company.legalName}</p>
           <p className="footer-meta">
-            <span>Samalkha · Delhi · India</span>
+            <span>Panipat · Delhi · India</span>
             <span className="footer-dot" aria-hidden="true">
               ·
             </span>

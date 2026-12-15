@@ -13,7 +13,7 @@ export default function IndustriesPage() {
       <PageHero
         kicker="Industries"
         title="Industries that use this metal, and the ones that bring it back."
-        lede="Cable works, telecom, motor shops, foundries, and rod mills both buy graded copper and aluminium lots and send scrap out. The Samalkha office sits in that loop."
+        lede="Cable works, telecom, motor shops, foundries, and rod mills both buy graded copper and aluminium lots and send scrap out. The Panipat office sits in that loop."
         breadcrumbLabel="Industries"
         breadcrumbPath="/industries"
       />
@@ -63,7 +63,7 @@ export default function IndustriesPage() {
             </p>
             <p>
               A photograph can start the conversation. The grade and the rate
-              wait until the metal is at Samalkha.
+              wait until the metal is at Panipat.
             </p>
             <div className="actions">
               <Link className="btn btn-ink" href="/grades">

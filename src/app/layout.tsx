@@ -100,7 +100,7 @@ export const metadata: Metadata = {
   },
   other: {
     "geo.region": "IN-HR",
-    "geo.placename": "Samalkha, Panipat, Haryana",
+    "geo.placename": "Panipat, Haryana",
     "geo.position": "29.2333;76.9333",
     ICBM: "29.2333, 76.9333",
   },

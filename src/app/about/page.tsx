@@ -13,7 +13,7 @@ export default function AboutPage() {
       <PageHero
         kicker="About"
         title="Copper and aluminium, settled with clarity."
-        lede={`${company.shortName} deals in copper and aluminium scrap from Samalkha, with sales offices across Delhi NCR. Quality-graded materials, transparent inspection, accurate weighment.`}
+        lede={`${company.shortName} deals in copper and aluminium scrap from Panipat, with sales offices across Delhi NCR. Quality-graded materials, transparent inspection, accurate weighment.`}
         breadcrumbLabel="About"
         breadcrumbPath="/about"
       />
