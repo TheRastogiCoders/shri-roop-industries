@@ -9,7 +9,7 @@ const explore = [
 ];
 
 const materials = [
-  { href: "/materials#millberry", label: "Millberry" },
+  { href: "/materials#millberry", label: "Millberry (lal maal)" },
   { href: "/materials#telewire", label: "Telewire" },
   { href: "/materials#armature", label: "Armature" },
   { href: "/materials", label: "All materials" },
@@ -28,8 +28,9 @@ export function Footer() {
             <Logo className="footer-logo" />
           </Link>
           <p className="footer-tagline">
-            Copper scrap at {purity} purity. Graded with care. Settled with
-            clarity at the Panipat office, with sales across Delhi NCR.
+            Procurement of lal maal (copper millberry), telewire, and armature
+            at {purity} purity. Graded with care at the Panipat office, with
+            sales across Delhi NCR.
           </p>
           <p className="hindi footer-hindi" lang="hi">
             {company.hindiName}

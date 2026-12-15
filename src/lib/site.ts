@@ -8,7 +8,7 @@ export const company = {
   shortName: "Shri Roop Industries",
   hindiName: "श्री रूप इंडस्ट्रीज प्राइवेट लिमिटेड",
   description:
-    "Copper scrap in Panipat and Delhi NCR. Millberry, telewire and armature copper at 99.9%+ purity with transparent inspection and accurate weighment.",
+    "Copper scrap in Panipat and Delhi NCR. Procurement of lal maal (copper millberry), telewire and armature copper at 99.9%+ purity with transparent inspection and accurate weighment.",
   streetAddress:
     "Khewat No. 1193, Khasra No. 70, NH-44, Near Different Gym, Opposite Geeta Ashram, GT Karnal Road",
   locality: "Panipat",
@@ -86,6 +86,7 @@ export const purity = "99.9%+" as const;
 
 export const ticker = [
   "Copper scrap",
+  "Lal maal (millberry)",
   "Millberry 99.9%+",
   "Telewire 99.9%+",
   "Armature copper 99.9%+",
@@ -97,9 +98,9 @@ export const samples = [
   {
     metal: "Millberry",
     tone: "copper" as MaterialTone,
-    line: `Purity ${purity}. Bare bright copper wire.`,
+    line: `Lal maal. Purity ${purity}. Bare bright copper wire.`,
     image: "/images/stock-copper-wire.jpg",
-    alt: "Bare bright millberry copper wire",
+    alt: "Lal maal (copper millberry) bare bright wire",
   },
   {
     metal: "Telewire",
@@ -121,14 +122,16 @@ export const products = [
   {
     id: "millberry",
     name: "Millberry",
+    alsoKnownAs: "Lal maal",
     metal: "Copper",
     tone: "copper" as MaterialTone,
     purity,
     image: "/images/stock-copper-wire.jpg",
-    alt: "Bare bright millberry copper wire",
-    summary: "Bare, bright, unalloyed copper wire with no insulation.",
+    alt: "Lal maal (copper millberry) bare bright wire",
+    summary:
+      "Lal maal: bare, bright, unalloyed copper millberry wire with no insulation.",
     detail:
-      "Millberry is bare bright copper wire, no insulation and no heavy burning. Supplied at 99.9%+ purity. Graded with care at the Panipat office; weight and grade are fixed from the lot itself.",
+      "We procure lal maal (copper millberry): bare bright copper wire with no insulation and no heavy burning. Supplied at 99.9%+ purity. Graded with care at the Panipat office; weight and grade are fixed from the lot itself.",
   },
   {
     id: "telewire",
@@ -160,7 +163,7 @@ export const gallery = [
   {
     src: "/images/stock-copper-wire.jpg",
     alt: "Bare bright millberry copper wire at the office",
-    caption: "Millberry",
+    caption: "Millberry (lal maal)",
   },
   {
     src: "/images/copper-cable.jpg",
@@ -185,7 +188,7 @@ export const yardPhoto = officePhoto;
 export const dealSteps = [
   {
     title: "Offer",
-    text: "Say whether the lot is millberry, telewire, or armature copper, and roughly how much there is. A photograph can start the conversation.",
+    text: "Say whether the lot is millberry (lal maal), telewire, or armature copper, and roughly how much there is. A photograph can start the conversation.",
   },
   {
     title: "Inspection",
@@ -220,7 +223,7 @@ export const gradeTerms = [
   {
     name: "Millberry",
     metal: "Copper",
-    text: `Bare, bright, unalloyed copper wire with no insulation and no heavy burning. Purity ${purity}.`,
+    text: `Also called lal maal. Bare, bright, unalloyed copper wire with no insulation and no heavy burning. We procure this grade at the Panipat office. Purity ${purity}.`,
   },
   {
     name: "Telewire",
@@ -248,7 +251,12 @@ export const faqs = [
   {
     question: "What materials does the office take?",
     answer:
-      "Copper scrap only: millberry, telewire, and armature copper. Materials are supplied at 99.9%+ purity with transparent inspection and accurate weighment.",
+      "Copper scrap only: millberry (lal maal), telewire, and armature copper. We procure lal maal (copper millberry) along with telewire and armature. Materials are supplied at 99.9%+ purity with transparent inspection and accurate weighment.",
+  },
+  {
+    question: "What is lal maal?",
+    answer:
+      "Lal maal is the common trade name for copper millberry: bare bright copper wire with no insulation. We procure lal maal at the Panipat office after on-site inspection and transparent weighment.",
   },
   {
     question: "What purity do you supply?",
@@ -317,7 +325,7 @@ export const briefing = [
   },
   {
     title: "Form",
-    text: "Millberry, telewire, or armature copper.",
+    text: "Millberry (lal maal), telewire, or armature copper.",
   },
   {
     title: "Condition",
@@ -334,7 +342,7 @@ export const briefing = [
 ] as const;
 
 export const materialOptions = [
-  "Millberry copper",
+  "Lal maal / Millberry copper",
   "Telewire",
   "Armature copper",
   "Not sure yet",
@@ -361,8 +369,8 @@ export const materials: {
       `We deal in quality-graded copper with transparent inspection and accurate weighment. From millberry and telewire to armature copper, every lot is graded with care at the Panipat office. All copper products are supplied at ${purity} purity.`,
     forms: [
       {
-        name: "Millberry",
-        note: `Bare, bright, unalloyed copper wire. No insulation and no heavy burning. Purity ${purity}.`,
+        name: "Millberry (lal maal)",
+        note: `Also called lal maal. Bare, bright, unalloyed copper wire. No insulation and no heavy burning. We procure this grade. Purity ${purity}.`,
         purity,
       },
       {
@@ -461,9 +469,11 @@ export const jsonLd = {
   hasMap: mapsSearchUrl(),
   knowsAbout: [
     "Copper scrap",
+    "Lal maal",
     "Millberry copper",
     "Telewire",
     "Armature copper",
     "99.9% purity copper",
+    "Procurement of lal maal",
   ],
 };

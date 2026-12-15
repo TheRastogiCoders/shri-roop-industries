@@ -45,15 +45,14 @@ export default function HomePage() {
               <em>Graded with care. Settled with clarity.</em>
             </h1>
             <p className="hero-lede">
-              {company.legalName} deals in copper scrap, offering quality-graded
-              materials with transparent inspection and accurate weighment. From
-              Millberry and Telewire to Armature copper, we focus on
-              straightforward transactions and dependable business
-              relationships.
+              {company.legalName} deals in copper scrap, including procurement of
+              lal maal (copper millberry), telewire, and armature copper.
+              Quality-graded materials with transparent inspection and accurate
+              weighment.
             </p>
             <ul className="hero-points" aria-label="At a glance">
+              <li>Lal maal (Millberry)</li>
               <li>{purity} Purity</li>
-              <li>On-site Inspection</li>
               <li>Transparent Weighment</li>
             </ul>
             <div className="actions">

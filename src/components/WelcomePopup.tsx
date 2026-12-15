@@ -93,7 +93,8 @@ export function WelcomePopup() {
         <p className="kicker kicker-on-dark">Welcome</p>
         <h2 id={titleId}>{company.shortName}</h2>
         <p>
-          Copper scrap at {purity} purity, graded with care,
+          Procurement of lal maal (copper millberry), telewire, and armature at{" "}
+          {purity} purity, graded with care,
           settled with clarity at our Panipat office. Call{" "}
           {company.phoneDisplay}.
         </p>

@@ -15,7 +15,7 @@ export default function MaterialsPage() {
       <PageHero
         kicker="Materials"
         title="Copper scrap, graded with care."
-        lede={`Quality-graded copper at ${purity} purity: Millberry, Telewire, and Armature. Transparent inspection and accurate weighment at Panipat.`}
+        lede={`Quality-graded copper at ${purity} purity: Millberry (lal maal), Telewire, and Armature. We procure lal maal with transparent inspection and accurate weighment at Panipat.`}
         breadcrumbLabel="Materials"
         breadcrumbPath="/materials"
       />
@@ -26,8 +26,8 @@ export default function MaterialsPage() {
           <h2>What we deal in, at {purity} purity.</h2>
           <p className="measure">
             Three copper grades for workshops, collectors, and melting shops:
-            Millberry, Telewire, and Armature. Every product on this page is
-            graded with care and settled with clarity.
+            Millberry (lal maal), Telewire, and Armature. We procure lal maal
+            (copper millberry) with the same care as every other lot.
           </p>
           <div className="product-grid">
             {products.map((product) => (
@@ -40,6 +40,11 @@ export default function MaterialsPage() {
                 <div className="product-copy">
                   <p className="product-purity">Purity {product.purity}</p>
                   <h3>{product.name}</h3>
+                  {"alsoKnownAs" in product && product.alsoKnownAs ? (
+                    <p className="product-aka">
+                      Also known as {product.alsoKnownAs}
+                    </p>
+                  ) : null}
                   <p>{product.detail}</p>
                 </div>
               </article>

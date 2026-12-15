@@ -11,7 +11,7 @@ export default function GradesPage() {
       <PageHero
         kicker="Grades"
         title="The names used on site."
-        lede="Millberry, telewire, and armature copper, quality-graded at 99.9%+ purity. A grade name is a start. The grade is the metal itself."
+        lede="Millberry (lal maal), telewire, and armature copper, quality-graded at 99.9%+ purity. A grade name is a start. The grade is the metal itself."
         breadcrumbLabel="Grades"
         breadcrumbPath="/grades"
       />

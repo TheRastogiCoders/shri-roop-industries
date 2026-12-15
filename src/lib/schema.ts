@@ -9,7 +9,7 @@ export const ogImage = {
 } as const;
 
 export const seoDescription =
-  "Copper scrap in Panipat & Delhi NCR. Millberry, telewire and armature copper at 99.9%+ purity. Transparent inspection and weighment. GSTIN 06AAICV0763E1ZF.";
+  "Copper scrap in Panipat & Delhi NCR. Procurement of lal maal (copper millberry), telewire and armature at 99.9%+ purity. Transparent inspection and weighment. GSTIN 06AAICV0763E1ZF.";
 
 export function websiteJsonLd() {
   return {

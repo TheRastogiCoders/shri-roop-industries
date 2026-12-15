@@ -31,9 +31,9 @@ export default function AboutPage() {
                 through the Delhi NCR offices on the contact page.
               </p>
               <p>
-                From Millberry and Telewire to Armature copper, we focus on
-                straightforward transactions and dependable business
-                relationships. GSTIN {company.gstin}.
+                From lal maal (copper millberry) and telewire to armature
+                copper, we focus on straightforward transactions and dependable
+                business relationships. GSTIN {company.gstin}.
               </p>
             </div>
           </div>

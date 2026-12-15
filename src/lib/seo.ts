@@ -34,15 +34,15 @@ export const pages: SitePage[] = [
     // Keep short so browser tabs show the full phrase.
     title: `${brand} | Copper Scrap`,
     description:
-      "Buy and sell copper scrap in Panipat and Delhi NCR. Millberry, telewire and armature copper at 99.9%+ purity with transparent weighment.",
+      "Buy and sell copper scrap in Panipat and Delhi NCR. Procurement of lal maal (copper millberry), telewire and armature at 99.9%+ purity with transparent weighment.",
     keywords: [
       "copper scrap Panipat",
+      "lal maal copper",
+      "lal maal millberry",
       "millberry copper Panipat",
       "telewire copper scrap",
       "armature copper scrap",
       "Shri Roop Industries",
-      "non ferrous scrap Haryana",
-      "copper scrap GT Karnal Road",
       "copper scrap Delhi NCR",
     ],
     changeFrequency: "weekly",
@@ -53,12 +53,12 @@ export const pages: SitePage[] = [
     mdPath: "/materials.md",
     title: `Materials | Millberry, Telewire & Armature | ${brand}`,
     description:
-      "Explore millberry, telewire and armature copper at 99.9%+ purity from Shri Roop Industries, Panipat.",
+      "Explore millberry (lal maal), telewire and armature copper at 99.9%+ purity from Shri Roop Industries, Panipat. We procure lal maal.",
     keywords: [
+      "lal maal copper millberry",
       "millberry copper 99.9%",
       "telewire copper India",
       "armature copper scrap",
-      "copper scrap grades",
       "copper scrap Panipat",
     ],
     changeFrequency: "monthly",

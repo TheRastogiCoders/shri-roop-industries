@@ -838,6 +838,13 @@ p {
   letter-spacing: -0.015em;
 }
 
+.product-aka {
+  margin: 0;
+  color: var(--copper-deep);
+  font-size: 0.84rem;
+  font-weight: 600;
+}
+
 .product-copy p:last-child {
   color: var(--ink-soft);
   font-size: 0.95rem;
